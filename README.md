@@ -2,13 +2,13 @@
 
 <img src="./assets/profile-banner.svg" alt="Daniyal Saleem — software engineering portfolio" width="100%"/>
 
-[About](#about-me) · [Projects](#featured-projects) · [Tech stack](#technical-toolkit) · [AI engineering](#ai-assisted-engineering) · [Connect](#connect)
+[About](#about-me) · [Projects](#featured-projects) · [Tech stack](#technical-toolkit) · [Connect](#connect)
 
 </div>
 
 ## About me
 
-I'm a software engineer based in Pakistan, focused on practical web applications, business software, Python automation and technical SEO. I use AI as a development accelerator while taking responsibility for understanding, reviewing, testing and maintaining the result.
+I'm a software engineer based in Pakistan, focused on practical web applications, business software, Python automation and technical SEO. My focus is on maintainable code, responsive interfaces, reliable deployment and practical solutions to real business problems.
 
 ```javascript
 const daniyal = {
@@ -24,7 +24,7 @@ const daniyal = {
     "Technical SEO and web performance solutions"
   ],
 
-  extendedStackWithAI: [
+  developmentInterests: [
     "React, Next.js and MERN applications",
     "Dart, Flutter and Laravel projects",
     "Database, deployment and integration prototypes"
@@ -32,8 +32,8 @@ const daniyal = {
 
   engineeringFocus: [
     "Understand the problem before writing code",
-    "Use AI for implementation, debugging and research",
-    "Review generated code, validate behavior and test changes",
+    "Develop, debug and refine software solutions",
+    "Review code, validate behavior and test changes",
     "Document setup, trade-offs and deployment"
   ],
 
@@ -75,50 +75,43 @@ A frontend learning project with a responsive static website, custom breakpoints
 
 ## Technical toolkit
 
-Technologies used in my web projects and engineering workflows, followed by technologies I can explore and implement with AI assistance.
+My development toolkit and technologies I work with or explore across software engineering, automation and web infrastructure.
 
-### Languages & markup
+### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### Frontend, backend & publishing
+### Frontend & mobile
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-374151?style=for-the-badge&logo=flask&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-246B78?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Pillow](https://img.shields.io/badge/Pillow-426B88?style=for-the-badge&logo=python&logoColor=white) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-### Infrastructure & web quality
+### Backend & full-stack
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Technical SEO](https://img.shields.io/badge/Technical%20SEO-246B78?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-374151?style=for-the-badge&logo=flask&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white) ![MERN Stack](https://img.shields.io/badge/MERN%20Stack-157B73?style=for-the-badge&logo=mongodb&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-246B78?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 
-### AI-assisted development — extended stack
+### Databases & backend services
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-3F8F29?style=for-the-badge&logo=mongodb&logoColor=white) ![MERN Stack](https://img.shields.io/badge/MERN%20Stack-157B73?style=for-the-badge&logo=mongodb&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-3F8F29?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-### AI-assisted exploration & prototyping
+### Blockchain & smart contract exploration
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) ![Hardhat](https://img.shields.io/badge/Hardhat-F5C542?style=for-the-badge&logo=ethereum&logoColor=black) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00A69C?style=for-the-badge&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-4351E8?style=for-the-badge&logo=render&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) ![Hardhat](https://img.shields.io/badge/Hardhat-F5C542?style=for-the-badge&logo=ethereum&logoColor=black)
 
-### AI engineering workflow
+### Developer tools & automation
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-147D72?style=for-the-badge&logo=openai&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-24292F?style=for-the-badge&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-C66B4D?style=for-the-badge&logo=anthropic&logoColor=white) ![AI-assisted coding](https://img.shields.io/badge/AI--assisted%20coding-246B78?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-codeaurdaniyal-181717?style=for-the-badge&logo=github&logoColor=white) ![Pillow](https://img.shields.io/badge/Pillow-426B88?style=for-the-badge&logo=python&logoColor=white) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
+### Infrastructure & deployment
 
-The extended stack and exploration badges describe AI-assisted capability and learning areas, not claims of independent mastery or completed production projects in every technology.
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00A69C?style=for-the-badge&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-4351E8?style=for-the-badge&logo=render&logoColor=white)
 
-## AI-assisted engineering
+### Web performance & SEO
 
-![AI-assisted engineering workflow](./assets/ai-engineering.svg)
+![Technical SEO](https://img.shields.io/badge/Technical%20SEO-246B78?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
 
-I use AI coding assistants to speed up research, planning, implementation, refactoring, debugging, test design and technical documentation. For unfamiliar frameworks, I use official documentation and guided implementation to learn while building.
+### AI tools
 
-| Capability | Approach |
-| --- | --- |
-| Full-stack development | Break features into components, APIs and data flows; use AI to assist implementation |
-| Debugging & refactoring | Investigate errors, review proposed fixes and check for regressions |
-| API integration | Verify endpoints, permissions, validation and credential handling |
-| Quality & security | Review generated code, run relevant tests and avoid exposing secrets |
-| Deployment & documentation | Prepare reproducible setup steps and validate configuration |
-
-AI is a tool in my engineering workflow, not a substitute for code review, verification or professional judgment.
+![ChatGPT](https://img.shields.io/badge/ChatGPT-147D72?style=for-the-badge&logo=openai&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-24292F?style=for-the-badge&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-C66B4D?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ## Web portfolio
 
