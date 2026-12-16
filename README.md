@@ -1,42 +1,71 @@
-# Hi, I'm Daniyal Saleem
+# Daniyal Saleem
 
-**Software Engineer · Full-Stack Developer · Technical SEO**
+**Software Engineer | Full-Stack Web Development | Technical SEO**
 
-Based in Pakistan. I build web applications, business software, and digital products with a focus on maintainability, performance, and practical user needs.
+Based in Pakistan. I develop web applications and business software, with a focus on practical workflows, maintainable interfaces, web performance and reliable deployment.
 
-## What I work on
+## Selected engineering projects
 
-- Full-stack web development and responsive interfaces
-- Business management software and workflow automation
-- Technical SEO, site architecture, and web performance
-- Linux hosting, deployment, and website maintenance
+### MI Water Management — Business operations software
 
-## Selected projects
+**Python · Flask · JavaScript · HTML · CSS**
+
+A management application for a drinking-water distribution business, covering customer accounts, sales, bottle returns, billing, payments, inventory and reporting.
+
+- Organized administrative workflows around customer, inventory and accounting modules.
+- Developed interfaces for customer ledgers, payment records and sales reports.
+- Separated the public portfolio from proprietary business logic and customer data.
+
+[Engineering case study and interface gallery](./portfolio/mi-water-management/)
+
+### Stylish Names Online — Web application
+
+**Python · HTML · CSS · JavaScript · Static site generation**
+
+A browser-based name styling tool for gaming and social media.
+
+- Client-side text transformation and copy-to-clipboard workflows.
+- Static build pipeline for generator pages and informational content.
+- Technical SEO, canonical URLs, internal navigation and performance-focused deployment.
+
+[Live website](https://stylish-names.online/)
+
+### Metro CDMX & Metro Riyadh — Multilingual information platforms
+
+**Static websites · Multilingual site architecture · Technical SEO**
+
+Public-facing metro information websites with station and line pages, localized navigation and station map integration.
+
+[Metro CDMX — Spanish / English](https://metro-cdmx.mx/) · [Metro Riyadh — Arabic / English](https://metroalriyadh.com/)
+
+## Additional web projects
 
 | Project | Focus |
 | --- | --- |
 | [Inbound Pakistan](https://inboundpakistan.com/) | Travel and tourism website |
-| [Hunza Tour Packages](https://hunzatourpackages.pk/) | Tour packages and travel information website |
-| [MI Water](https://mi-water.com/) | Drinking water business website |
-| [MI Water Management — Portfolio Edition](./portfolio/mi-water-management/) | Business management software · project case study |
-| [Metro CDMX](https://metro-cdmx.mx/) | Bilingual metro information platform |
-| [Metro Riyadh](https://metroalriyadh.com/) | Multilingual metro information platform |
-| [Daniyal aur Tailwind](https://github.com/codeaurdaniyal/Daniyal-aur-Tailwind) | Frontend development and Tailwind CSS experiments |
-| [Content Hub](https://github.com/codeaurdaniyal/Content-Hub) | Planned React-based productivity workspace |
+| [Hunza Tour Packages](https://hunzatourpackages.pk/) | Tour packages and travel information |
+| [MI Water](https://mi-water.com/) | Drinking-water business website |
 
-Commercial project source code is kept private. Public repositories focus on learning, reusable tools, and documented engineering work.
+## Technical skills
 
-## Tools and technologies
+| Area | Technologies and practices |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, responsive design, Tailwind CSS |
+| Backend & tooling | Python, Flask, PHP, WordPress |
+| Infrastructure | Git, GitHub, Linux, VPS hosting, Cloudflare |
+| Web quality | Technical SEO, site architecture, accessibility, performance optimization |
+| Exploring | React and component-based frontend development |
 
-**Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS  
-**Development:** PHP, Python, WordPress  
-**Infrastructure:** Git, GitHub, Linux, VPS hosting, Cloudflare  
-**Web quality:** Technical SEO, accessibility, responsive design, performance optimization
+## Public development work
 
-## Engineering approach
+[Daniyal aur Tailwind](https://github.com/codeaurdaniyal/Daniyal-aur-Tailwind) — Frontend experiments and learning.
 
-I value clear documentation, incremental improvements, reliable releases, and software that solves real problems.
+[Content Hub](https://github.com/codeaurdaniyal/Content-Hub) — Planned React workspace; currently documentation only.
 
----
+Commercial projects have private source code. Public case studies and live websites illustrate project scope and interfaces; they are not substitutes for a source-code review or an executable demo.
 
-[Explore my repositories](https://github.com/codeaurdaniyal?tab=repositories)
+## Connect
+
+I'm interested in software engineering work involving web applications, business systems and web infrastructure.
+
+[GitHub repositories](https://github.com/codeaurdaniyal?tab=repositories)
