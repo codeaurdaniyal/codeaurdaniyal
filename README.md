@@ -117,12 +117,12 @@ My development toolkit and technologies I work with or explore across software e
 
 | Website | Project focus |
 | --- | --- |
-| Inbound Pakistan | Travel and tourism |
-| Hunza Tour Packages | Travel packages and information |
-| MI Water | Drinking-water business website |
-| Words Library | Word resource website |
-| Peinados.mx | Spanish-language hairstyle inspiration website |
-| Stylish Names | Stylish text and name generation website |
+| `inboundpakistan.com` | Travel and tourism |
+| `hunzatourpackages.pk` | Travel packages and information |
+| `mi-water.com` | Drinking-water business website |
+| `wordslibrary.com` | Word resource website |
+| `peinados.mx` | Spanish-language hairstyle inspiration website |
+| `stylish-names.net` | Stylish text and name generation website |
 
 Commercial projects may have private source code. Live sites and portfolio previews demonstrate project scope; public repositories provide inspectable source where available.
 
