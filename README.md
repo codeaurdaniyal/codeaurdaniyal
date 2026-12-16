@@ -18,18 +18,6 @@ A management application for a drinking-water distribution business, covering cu
 
 [Engineering case study and interface gallery](./portfolio/mi-water-management/)
 
-### Stylish Names Online — Web application
-
-**Python · HTML · CSS · JavaScript · Static site generation**
-
-A browser-based name styling tool for gaming and social media.
-
-- Client-side text transformation and copy-to-clipboard workflows.
-- Static build pipeline for generator pages and informational content.
-- Technical SEO, canonical URLs, internal navigation and performance-focused deployment.
-
-[Live website](https://stylish-names.online/)
-
 ### Metro CDMX & Metro Riyadh — Multilingual information platforms
 
 **Static websites · Multilingual site architecture · Technical SEO**
