@@ -20,11 +20,12 @@ A management application for a drinking-water distribution business, covering cu
 
 ## Additional web projects
 
-| Project | Focus |
-| --- | --- |
-| [Inbound Pakistan](https://inboundpakistan.com/) | Travel and tourism website |
-| [Hunza Tour Packages](https://hunzatourpackages.pk/) | Tour packages and travel information |
-| [MI Water](https://mi-water.com/) | Drinking-water business website |
+| Project | Website | Focus |
+| --- | --- | --- |
+| Inbound Pakistan | `inboundpakistan.com` | Travel and tourism website |
+| Hunza Tour Packages | `hunzatourpackages.pk` | Tour packages and travel information |
+| MI Water | [mi-water.com](https://mi-water.com/) | Drinking-water business website |
+| Words Library | `wordslibrary.com` | Word resource website |
 
 ## Technical skills
 
