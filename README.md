@@ -15,7 +15,9 @@ Based in Pakistan. I build web applications, business software, and digital prod
 
 | Project | Focus |
 | --- | --- |
-| [Stylish Names Online](https://stylish-names.online/) | Unicode text generation and creative naming tools |
+| [Inbound Pakistan](https://inboundpakistan.com/) | Travel and tourism website |
+| [Hunza Tour Packages](https://hunzatourpackages.pk/) | Tour packages and travel information website |
+| [MI Water](https://mi-water.com/) | Drinking water business website |
 | MI Water Management | Business software for customer accounts, billing, and delivery operations |
 | [Metro CDMX](https://metro-cdmx.mx/) | Bilingual metro information platform |
 | [Metro Riyadh](https://metroalriyadh.com/) | Multilingual metro information platform |
