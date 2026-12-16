@@ -1,94 +1,108 @@
-<div align="center">
-
 # MI Water Management
 
-**Water Distribution & Business Management Software**
+**Engineering case study | Water distribution and business management software**
 
-Developed by **Daniyal Saleem**
+Developed by [Daniyal Saleem](https://github.com/codeaurdaniyal)
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![Flask](https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/) ![Portfolio](https://img.shields.io/badge/Edition-Read--only%20Portfolio-0E4946?style=flat-square)
+**Stack:** Python · Flask · HTML · CSS · JavaScript  
+**Availability:** Proprietary application; public documentation and interface previews.
 
-[![Buy Now](https://img.shields.io/badge/BUY_NOW-Contact_on_WhatsApp-0E4946?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
+## Overview
 
-**Contact to buy the full project: 03112878243**
+MI Water Management is a business management application for drinking-water distribution operations. It brings customer accounts, sales, bottle returns, payments, inventory, employee assignments and financial reporting into a common administrative interface.
 
-</div>
+### Business problem
 
----
+Water distribution involves both financial transactions and physical bottle movements. Customer payments, outstanding balances, bottle returns and stock records need to be tracked alongside daily delivery and sales operations.
 
-## Project overview
+The application organizes these related workflows into dedicated administrative modules.
 
-MI Water Management is a business software project for managing drinking-water distribution operations. Its interface covers customer accounts, bottle sales and returns, billing, payments, inventory, employee assignments and expenditure reporting.
+## Engineering contributions
 
-## Dashboard showcase
+- Developed customer and billing interfaces for sales orders, payments and customer ledgers.
+- Organized product records, quantity updates and stock reporting into inventory workflows.
+- Designed reporting views for sales, customer balances, payments and expenses.
+- Structured the interface around distinct operational modules, with separate frontend and backend responsibilities.
 
-[![MI Water Management — dashboard interface preview](./mi-water-dashboard-preview.png)](./mi-water-dashboard-preview.png)
+## Functional architecture
 
-*Read-only interface preview. The screenshot is not connected to the production application. Displayed figures are not verified business performance metrics.*
+The diagram represents the documented functional organization, rather than a verified deployment topology or database schema.
 
-[**Buy Now / Request a functional demonstration**](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
+```mermaid
+flowchart TD
+    UI["Administrative web interface"] --> APP["Python / Flask application"]
+    APP --> C["Customers and billing"]
+    APP --> I["Products and inventory"]
+    APP --> E["Employees and delivery areas"]
+    APP --> F["Accounts and expenses"]
+    C --> R["Operational reporting"]
+    I --> R
+    F --> R
+```
 
-## Software Interface Gallery
+## Core workflows
 
-The following four visual showcase boards illustrate 21 module previews. Click any image to open it at full resolution. These are edited portfolio illustrations of the interface, not recordings of live software execution.
+| Area | Capabilities |
+| --- | --- |
+| Customer operations | Customer accounts, order creation and editing, payments |
+| Billing and accounts | Customer ledgers, outstanding dues, balance sheets |
+| Inventory | Product records, quantity updates, outside filling, stock reports |
+| Sales reporting | Daily, monthly and yearly sales reports |
+| Employee operations | Employee records and delivery-area assignments |
+| Expenditure | Expense records and reports |
+| Account interface | Sign-in and account settings |
 
-### 1. Customer & Billing Modules
+## Engineering considerations
+
+| Business requirement | Design approach |
+| --- | --- |
+| Track reusable bottles alongside financial transactions | Distinct sales, returns, payment and stock workflows |
+| Support day-to-day administration | Group related operations into dedicated interface modules |
+| Make operational records understandable | Customer ledgers, stock reports and period-based sales reporting |
+| Protect commercial information | Publish documentation and visual previews separately from production code and records |
+
+## Dashboard preview
+
+[![MI Water Management dashboard portfolio preview](./mi-water-dashboard-preview.png)](./mi-water-dashboard-preview.png)
+
+*Portfolio illustration; not connected to the running application. Displayed figures are illustrative, not verified business results.*
+
+## Interface gallery
+
+These four boards contain 21 edited interface previews. They demonstrate the intended interface structure and module coverage, not live execution. Click any image to view it at full resolution.
+
+### Customer and billing
 
 Customer accounts, sales orders, order editing, payment entry, outstanding dues and customer ledgers.
 
 [![Customer and billing modules](./01-customer-billing-modules.png)](./01-customer-billing-modules.png)
 
-### 2. Product & Inventory Modules
+### Products and inventory
 
-Product creation, quantity updates, outside filling and stock reports.
+Product creation, quantity updates, outside filling and stock reporting.
 
 [![Product and inventory modules](./02-product-inventory-modules.png)](./02-product-inventory-modules.png)
 
-### 3. Reports & Account Sheets
+### Reporting and accounts
 
-Daily, monthly and yearly sales reports, monthly balance sheets, payment reports and customer balances.
+Sales reports, balance sheets, payment reports and customer balances.
 
-[![Reports and account sheets](./03-reports-account-sheets.png)](./03-reports-account-sheets.png)
+[![Reporting and account modules](./03-reports-account-sheets.png)](./03-reports-account-sheets.png)
 
-### 4. Employees, Settings & Access
+### Employees and settings
 
 Employee accounts, delivery-area assignments, expenditure, account settings and sign-in interface.
 
 [![Employees, settings and access modules](./04-employees-settings-access.png)](./04-employees-settings-access.png)
 
-## Modules and capabilities
+## Source availability
 
-| Module | Scope |
-| --- | --- |
-| Dashboard | Bottle sales and returns, billing, payments, expenses and business reporting |
-| Product management | Product records, quantity updates, outside filling and stock reports |
-| Customer management | Customer accounts, sales orders, order editing and payments |
-| Accounts | Customer ledgers, dues, customer balance sheets and monthly balance sheets |
-| Employee management | Employee records and delivery-area assignments |
-| Sales reports | Daily, monthly and yearly reports |
-| Expenditure | Expense records and reporting |
-| Account interface | Sign-in and account settings |
+The production application is proprietary. This public case study does not distribute the database, authentication implementation, original business logic, production configuration, customer records or payment credentials.
 
-The module list describes the original project, not executable functionality in this public repository.
+A database schema, test suite, benchmark results and executable demonstration are not included in this repository. No claims about those artifacts are made here.
 
-## Engineering approach
+## Contact
 
-- Administrative interfaces organized by operational module.
-- Separate frontend and backend responsibilities in the production project.
-- Reporting views for customer, stock, sales and expenditure records.
-- Public portfolio presentation separated from proprietary application logic.
+For a functional demonstration or commercial licensing inquiry, [contact the developer on WhatsApp](https://wa.me/923112878243?text=Hello%2C%20I%20would%20like%20to%20learn%20more%20about%20MI%20Water%20Management%20Software.).
 
-## Technology stack
-
-**Production:** Python, Flask, HTML, CSS and JavaScript.
-
-**Public portfolio:** documentation and read-only interface previews. No database, authentication, original business logic, production configuration, customer records or payment credentials are distributed.
-
-## Access and purchase
-
-The commercial software is proprietary. This repository is a portfolio showcase, not a free distribution of the application.
-
-**Contact Daniyal Saleem — 03112878243**
-
-[![Purchase inquiry](https://img.shields.io/badge/Contact_Developer-WhatsApp-0E4946?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
-
+[Back to engineering portfolio](../../README.md)
