@@ -1,5 +1,9 @@
 # MI Water Management
 
+> **Interested in buying the full project?**  
+> Contact Daniyal Saleem: **03112878243**  
+> [Contact on WhatsApp](https://wa.me/923112878243)
+
 A business management application developed for MI Water, a drinking-water distribution business.
 
 ## Project overview
