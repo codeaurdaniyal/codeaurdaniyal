@@ -2,7 +2,11 @@
 
 <img src="./assets/profile-banner.svg" alt="Daniyal Saleem — software engineering portfolio" width="100%"/>
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Flask](https://img.shields.io/badge/Flask-374151?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/) [![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://wordpress.org/) [![GitHub](https://img.shields.io/badge/GitHub-codeaurdaniyal-24292f?style=flat-square&logo=github)](https://github.com/codeaurdaniyal)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/) [![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev/)
+
+[![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)](https://react.dev/) [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/) [![Flask](https://img.shields.io/badge/Flask-374151?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/) [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com/) [![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://wordpress.org/)
+
+[![MongoDB](https://img.shields.io/badge/MongoDB-3F8F29?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/) [![Express.js](https://img.shields.io/badge/Express.js-404040?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/) [![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/) [![MERN Stack](https://img.shields.io/badge/MERN%20Stack-157B73?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/resources/languages/mern-stack) [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/codeaurdaniyal)
 
 [Projects](#featured-projects) · [Technical toolkit](#technical-toolkit) · [Web portfolio](#web-portfolio) · [Connect](#connect)
 
@@ -50,7 +54,7 @@ A frontend learning project with a responsive static website, custom breakpoints
 | CMS | WordPress, application passwords, content workflows |
 | Infrastructure | Git, GitHub, Linux, VPS hosting, Cloudflare |
 | Web quality | Technical SEO, site architecture, accessibility and performance optimization |
-| Currently exploring | React and component-based development |
+| Additional technologies & areas of interest | Dart, Laravel, Next.js, MERN stack (MongoDB, Express.js, React, Node.js) |
 
 ## Web portfolio
 
