@@ -18,7 +18,7 @@ Based in Pakistan. I build web applications, business software, and digital prod
 | [Inbound Pakistan](https://inboundpakistan.com/) | Travel and tourism website |
 | [Hunza Tour Packages](https://hunzatourpackages.pk/) | Tour packages and travel information website |
 | [MI Water](https://mi-water.com/) | Drinking water business website |
-| [MI Water Management — Portfolio Edition](./portfolio/mi-water-management/) | Business management software · sanitized case study and static demo |
+| [MI Water Management — Portfolio Edition](./portfolio/mi-water-management/) | Business management software · project case study |
 | [Metro CDMX](https://metro-cdmx.mx/) | Bilingual metro information platform |
 | [Metro Riyadh](https://metroalriyadh.com/) | Multilingual metro information platform |
 | [Daniyal aur Tailwind](https://github.com/codeaurdaniyal/Daniyal-aur-Tailwind) | Frontend development and Tailwind CSS experiments |
