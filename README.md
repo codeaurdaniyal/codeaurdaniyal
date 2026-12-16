@@ -24,7 +24,7 @@ A management application for a drinking-water distribution business, covering cu
 | --- | --- | --- |
 | Inbound Pakistan | `inboundpakistan.com` | Travel and tourism website |
 | Hunza Tour Packages | `hunzatourpackages.pk` | Tour packages and travel information |
-| MI Water | [mi-water.com](https://mi-water.com/) | Drinking-water business website |
+| MI Water | `mi-water.com` | Drinking-water business website |
 | Words Library | `wordslibrary.com` | Word resource website |
 
 ## Technical skills
