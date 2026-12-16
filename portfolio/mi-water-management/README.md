@@ -28,6 +28,33 @@ MI Water Management is a business software project for managing drinking-water d
 
 [**Buy Now / Request a functional demonstration**](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
 
+## Software Interface Gallery
+
+The following four visual showcase boards illustrate 21 module previews. Click any image to open it at full resolution. These are edited portfolio illustrations of the interface, not recordings of live software execution.
+
+### 1. Customer & Billing Modules
+
+Customer accounts, sales orders, order editing, payment entry, outstanding dues and customer ledgers.
+
+[![Customer and billing modules](./01-customer-billing-modules.png)](./01-customer-billing-modules.png)
+
+### 2. Product & Inventory Modules
+
+Product creation, quantity updates, outside filling and stock reports.
+
+[![Product and inventory modules](./02-product-inventory-modules.png)](./02-product-inventory-modules.png)
+
+### 3. Reports & Account Sheets
+
+Daily, monthly and yearly sales reports, monthly balance sheets, payment reports and customer balances.
+
+[![Reports and account sheets](./03-reports-account-sheets.png)](./03-reports-account-sheets.png)
+
+### 4. Employees, Settings & Access
+
+Employee accounts, delivery-area assignments, expenditure, account settings and sign-in interface.
+
+[![Employees, settings and access modules](./04-employees-settings-access.png)](./04-employees-settings-access.png)
 
 ## Modules and capabilities
 
