@@ -1,28 +1,23 @@
-# MI Water Management — Portfolio Edition
+# MI Water Management
 
-A visual demonstration of a business management application developed for a drinking-water distribution business.
+A business management application developed for MI Water, a drinking-water distribution business.
 
-## Production project overview
+## Project overview
 
-The original application supports customer accounts, billing, delivery operations, product and stock management, expenses, and business reporting.
+The application provides an administrative dashboard for managing customer accounts, sales orders, payments, bottle quantities, inventory, employee assignments, expenses and business reports.
 
-## Public demonstration
+## Interface showcase
 
-The [dashboard mockup](./index.html) is a newly authored, standalone HTML/CSS illustration using fictional sample values. It is not the original application's user interface or a functioning management system.
+The portfolio is intended to showcase the original application layout using a sanitized screenshot with fictional sample values, rather than a redesigned demo or production source code.
 
-To view it, download the HTML file and open it in a browser. No dependencies, server, network access, credentials or database are required.
+## Technologies
 
-## Scope and limitations
+Python, Flask, HTML, CSS and JavaScript.
 
-- Illustrative dashboard, delivery overview and report layout.
-- All names, reference numbers and financial figures are fictional.
-- No real transactions, calculations, persistence, authentication, messaging or integrations.
-- No original production files, assets, configuration, proprietary algorithms or customer information are distributed.
+## Proprietary software
 
-## Production technology
+This is a documentation-only portfolio entry. The production backend, original source files, database design, business calculations, authentication, integrations and customer records are not included.
 
-The original archive uses Python/Flask, HTML, CSS and JavaScript. Production source code and implementation details are not included in this portfolio.
+No license to the commercial software is granted.
 
-## Attribution
-
-Developed by [Daniyal Saleem](https://github.com/codeaurdaniyal). This demonstration is provided for portfolio evaluation. No license to the underlying commercial software is granted.
+Developed by [Daniyal Saleem](https://github.com/codeaurdaniyal).
