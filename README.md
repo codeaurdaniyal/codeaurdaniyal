@@ -18,14 +18,6 @@ A management application for a drinking-water distribution business, covering cu
 
 [Engineering case study and interface gallery](./portfolio/mi-water-management/)
 
-### Metro CDMX & Metro Riyadh — Multilingual information platforms
-
-**Static websites · Multilingual site architecture · Technical SEO**
-
-Public-facing metro information websites with station and line pages, localized navigation and station map integration.
-
-[Metro CDMX — Spanish / English](https://metro-cdmx.mx/) · [Metro Riyadh — Arabic / English](https://metroalriyadh.com/)
-
 ## Additional web projects
 
 | Project | Focus |
