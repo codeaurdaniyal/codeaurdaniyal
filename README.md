@@ -121,6 +121,8 @@ My development toolkit and technologies I work with or explore across software e
 | [Hunza Tour Packages](https://hunzatourpackages.pk/) | Travel packages and information |
 | [MI Water](https://mi-water.com/) | Drinking-water business website |
 | [Words Library](https://wordslibrary.com/) | Word resource website |
+| [Peinados.mx](https://peinados.mx/) | Spanish-language hairstyle inspiration website |
+| [Stylish Names](https://stylish-names.net/) | Stylish text and name generation website |
 
 Commercial projects may have private source code. Live sites and portfolio previews demonstrate project scope; public repositories provide inspectable source where available.
 
