@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Daniyal Saleem
 
-<!--
-**codeaurdaniyal/codeaurdaniyal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer · Full-Stack Developer · Technical SEO**
 
-Here are some ideas to get you started:
+Based in Pakistan. I build web applications, business software, and digital products with a focus on maintainability, performance, and practical user needs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- Full-stack web development and responsive interfaces
+- Business management software and workflow automation
+- Technical SEO, site architecture, and web performance
+- Linux hosting, deployment, and website maintenance
+
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Stylish Names Online](https://stylish-names.online/) | Unicode text generation and creative naming tools |
+| MI Water Management | Business software for customer accounts, billing, and delivery operations |
+| [Metro CDMX](https://metro-cdmx.mx/) | Bilingual metro information platform |
+| [Metro Riyadh](https://metroalriyadh.com/) | Multilingual metro information platform |
+| [Daniyal aur Tailwind](https://github.com/codeaurdaniyal/Daniyal-aur-Tailwind) | Frontend development and Tailwind CSS experiments |
+| [Content Hub](https://github.com/codeaurdaniyal/Content-Hub) | Planned React-based productivity workspace |
+
+Commercial project source code is kept private. Public repositories focus on learning, reusable tools, and documented engineering work.
+
+## Tools and technologies
+
+**Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS  
+**Development:** PHP, Python, WordPress  
+**Infrastructure:** Git, GitHub, Linux, VPS hosting, Cloudflare  
+**Web quality:** Technical SEO, accessibility, responsive design, performance optimization
+
+## Engineering approach
+
+I value clear documentation, incremental improvements, reliable releases, and software that solves real problems.
+
+---
+
+[Explore my repositories](https://github.com/codeaurdaniyal?tab=repositories)
