@@ -1,27 +1,66 @@
+<div align="center">
+
 # MI Water Management
 
-> **Interested in buying the full project?**  
-> Contact Daniyal Saleem: **03112878243**  
-> [Contact on WhatsApp](https://wa.me/923112878243)
+**Water Distribution & Business Management Software**
 
-A business management application developed for MI Water, a drinking-water distribution business.
+Developed by **Daniyal Saleem**
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![Flask](https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/) ![Portfolio](https://img.shields.io/badge/Edition-Read--only%20Portfolio-0E4946?style=flat-square)
+
+[![Buy Now](https://img.shields.io/badge/BUY_NOW-Contact_on_WhatsApp-0E4946?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
+
+**Contact to buy the full project: 03112878243**
+
+</div>
+
+---
 
 ## Project overview
 
-The application provides an administrative dashboard for managing customer accounts, sales orders, payments, bottle quantities, inventory, employee assignments, expenses and business reports.
+MI Water Management is a business software project for managing drinking-water distribution operations. Its interface covers customer accounts, bottle sales and returns, billing, payments, inventory, employee assignments and expenditure reporting.
 
-## Interface showcase
+## Dashboard showcase
 
-The portfolio is intended to showcase the original application layout using a sanitized screenshot with fictional sample values, rather than a redesigned demo or production source code.
+![MI Water dashboard — offline interface preview with sample values](./MI-Water-original-dashboard-preview.png)
 
-## Technologies
+*The original interface is shown as an offline, read-only preview. The displayed values are demonstration data, not a live connection to the production software.*
 
-Python, Flask, HTML, CSS and JavaScript.
+[**Buy Now / Request a functional demonstration**](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
 
-## Proprietary software
+## Modules and capabilities
 
-This is a documentation-only portfolio entry. The production backend, original source files, database design, business calculations, authentication, integrations and customer records are not included.
+| Module | Scope |
+| --- | --- |
+| Dashboard | Bottle sales and returns, billing, payments, expenses and business reporting |
+| Product management | Product records, quantity updates, outside filling and stock reports |
+| Customer management | Customer accounts, sales orders, order editing and payments |
+| Accounts | Customer ledgers, dues, customer balance sheets and monthly balance sheets |
+| Employee management | Employee records and delivery-area assignments |
+| Sales reports | Daily, monthly and yearly reports |
+| Expenditure | Expense records and reporting |
+| Account interface | Sign-in and account settings |
 
-No license to the commercial software is granted.
+The module list describes the original project, not executable functionality in this public repository.
 
-Developed by [Daniyal Saleem](https://github.com/codeaurdaniyal).
+## Engineering approach
+
+- Administrative interfaces organized by operational module.
+- Separate frontend and backend responsibilities in the production project.
+- Reporting views for customer, stock, sales and expenditure records.
+- Public portfolio presentation separated from proprietary application logic.
+
+## Technology stack
+
+**Production:** Python, Flask, HTML, CSS and JavaScript.
+
+**Public portfolio:** documentation and sanitized screenshots. No database, authentication, original business logic, production configuration, customer records or payment credentials are distributed.
+
+## Access and purchase
+
+The commercial software is proprietary. This repository is a portfolio showcase, not a free distribution of the application.
+
+**Contact Daniyal Saleem — 03112878243**
+
+[![Purchase inquiry](https://img.shields.io/badge/Contact_Developer-WhatsApp-0E4946?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
+
