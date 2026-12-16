@@ -28,13 +28,6 @@ MI Water Management is a business software project for managing drinking-water d
 
 [**Buy Now / Request a functional demonstration**](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
 
-## Complete Software Interface Showcase
-
-Explore the application's 22 offline interface previews, covering product management, customer accounts, billing, employee management, sales reporting and account settings.
-
-[![MI Water Management — 22 interface previews](./MI-Water-contact-sheet.jpg)](./MI-Water-contact-sheet.jpg)
-
-[View full-size interface collection](./MI-Water-contact-sheet.jpg) · [Request a functional demonstration](https://wa.me/923112878243?text=Hello%2C%20I%20am%20interested%20in%20MI%20Water%20Management%20Software.)
 
 ## Modules and capabilities
 
