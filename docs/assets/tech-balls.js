@@ -31,20 +31,24 @@
   function playOpeningIntro(){
     const overlay=document.getElementById('portfolio-intro');
     const field=document.getElementById('intro-balls');
-    const skip=document.getElementById('intro-skip');
     const root=document.documentElement;
-    if(!overlay||!field||!skip||!root.classList.contains('intro-pending')||motion.matches){
+    if(!overlay||!field||!root.classList.contains('intro-pending')||motion.matches){
       root.classList.remove('intro-pending');setupScrollReveals();return;
     }
     let done=false,exitTimer=0,revealTimer=0,cleanupTimer=0,failTimer=0;
     const content=[...document.querySelectorAll('body > header, body > main, body > footer, body > .skip')];
     overlay.hidden=false;
+    overlay.removeAttribute('aria-hidden');
+    overlay.classList.remove('is-exiting','is-leaving');
+    field.replaceChildren();
+    window.scrollTo({top:0,left:0,behavior:'instant'});
     content.forEach(el=>{el.inert=true;});
+    overlay.focus({preventScroll:true});
     function finish(explicit=false){
       if(done)return;done=true;
       clearTimeout(exitTimer);clearTimeout(revealTimer);clearTimeout(cleanupTimer);clearTimeout(failTimer);
-      try{sessionStorage.setItem('daniyal-intro-v2','1');}catch(_){}
       root.classList.remove('intro-pending');
+      window.scrollTo({top:0,left:0,behavior:'instant'});
       content.forEach(el=>{el.inert=false;});
       document.removeEventListener('keydown',onKey);
       window.removeEventListener('resize',onResize);
@@ -57,10 +61,9 @@
       cleanupTimer=setTimeout(()=>{overlay.hidden=true;field.replaceChildren();},410);
       setupScrollReveals();
     }
-    function onKey(event){if(event.key==='Escape'){event.preventDefault();finish(true);}else if(event.key==='Tab'){event.preventDefault();skip.focus({preventScroll:true});}}
+    function onKey(event){if(event.key==='Escape'){event.preventDefault();finish(true);}else if(event.key==='Tab'){event.preventDefault();overlay.focus({preventScroll:true});}}
     function onResize(){finish(false);}
     function onMotion(event){if(event.matches)finish(false);}
-    skip.addEventListener('click',()=>finish(true),{once:true});
     document.addEventListener('keydown',onKey);
     window.addEventListener('resize',onResize);
     if(motion.addEventListener)motion.addEventListener('change',onMotion);
@@ -94,5 +97,18 @@
       },2250);
     }catch(_){finish(false);}
   }
+  // Also handle a browser restoring the page from its back/forward cache.
+  window.addEventListener('pageshow',event=>{
+    if(event.persisted){
+      window.scrollTo({top:0,left:0,behavior:'instant'});
+      if(!motion.matches){
+        document.getElementById('home')?.classList.remove('hero-reveal');
+        document.documentElement.classList.add('intro-pending');
+        playOpeningIntro();
+      }
+    }else if(document.documentElement.classList.contains('intro-pending')){
+      window.scrollTo({top:0,left:0,behavior:'instant'});
+    }
+  });
   playOpeningIntro();
 })();
