@@ -70,7 +70,7 @@ html.intro-pending{overflow:hidden}
 
 
 
-.intro-copy{position:absolute;z-index:1;left:0;right:0;top:clamp(105px,20vh,230px);text-align:center;padding:0 18px;pointer-events:none;text-shadow:0 2px 20px #090e17}
+.intro-copy{position:absolute;z-index:1;left:0;right:0;top:clamp(105px,20vh,230px);text-align:center;padding:0 18px;pointer-events:none;text-shadow:0 1px 6px rgba(9,14,23,.26)}
 .intro-copy .eyebrow{justify-content:center;margin-bottom:14px;font-size:clamp(9px,1.2vw,12px)}
 .intro-copy h2{font-size:clamp(38px,7.5vw,105px);line-height:1.04;font-weight:790;letter-spacing:-.07em}
 .intro-copy h2>span{color:var(--accent)}
@@ -298,3 +298,7 @@ html.menu-open{overflow:hidden}
 #work .sketch-text b{font-size:clamp(16px,1.7vw,22px)}
 @media(max-width:1024px){#work .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#work .project-media{height:230px}}
 @media(max-width:680px){#work .project-grid{grid-template-columns:minmax(0,1fr);gap:15px}#work .project-media{height:clamp(200px,55vw,260px);padding:16px}#work .project-copy{padding:20px}}
+
+/* Keep the opening title crisp; fade only when the balls exit. */
+.intro-copy h2{color:#e9f0f7;text-shadow:0 1px 5px rgba(9,14,23,.22)}
+.hero.hero-reveal .hero-copy,.hero.hero-reveal .hero-visual{animation-duration:.78s;animation-timing-function:cubic-bezier(.22,1,.36,1)}

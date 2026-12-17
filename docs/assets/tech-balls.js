@@ -11,25 +11,38 @@
     img.addEventListener('load',show,{once:true});
     if(img.complete)show();
   });
-  // Reveal sections individually on entry; do not hide content awaiting JS or network.
+  // Reveal each section's content on entry, without hiding the static page before JavaScript.
+  const activeReveals=new Set();
   function setupScrollReveals(){
-    if(motion.matches || !('IntersectionObserver' in window) || !Element.prototype.animate)return;
-    const targets=[...document.querySelectorAll('#work .section-head, #work .project, #about > div, #career .section-head, #career .career-card, #stack .section-head, #stack .stack-grid > article, #web .section-head, #web .web-project-grid > article, #contact .contact')];
     if(scrollRevealObserver)scrollRevealObserver.disconnect();
+    activeReveals.forEach(a=>a.cancel());activeReveals.clear();
+    if(motion.matches || !('IntersectionObserver' in window) || !Element.prototype.animate)return;
+    const targets=[...document.querySelectorAll('#work .section-head, #work .project, #about > div, #career .section-head, #career .career-card, #stack .section-head, #stack .stack-grid > article, #web .section-head, #web .web-project-grid > article, #web .web-preview-note, #contact .contact, body > footer')];
     const observer=new IntersectionObserver(items=>{
+      let stagger=0;
       for(const item of items){
         if(!item.isIntersecting)continue;
         observer.unobserve(item.target);
-        if(motion.matches)continue;
-        item.target.animate([{opacity:0,transform:'translateY(24px)'},{opacity:1,transform:'translateY(0)'}],{duration:620,easing:'cubic-bezier(.2,.7,.2,1)',fill:'none'});
+        if(motion.matches || item.target.contains(document.activeElement))continue;
+        const animation=item.target.animate([
+          {opacity:0,transform:'translate3d(0,26px,0)'},
+          {opacity:1,transform:'translate3d(0,0,0)'}
+        ],{duration:740,delay:Math.min(stagger++*75,225),easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'});
+        activeReveals.add(animation);
+        animation.finished.then(()=>activeReveals.delete(animation),()=>activeReveals.delete(animation));
       }
-    },{threshold:.08});
+    },{threshold:0,rootMargin:'0px 0px -12px 0px'});
     scrollRevealObserver=observer;
     targets.forEach(el=>{
-      // Items already visible are left alone; later scroll entries animate.
-      if(el.getBoundingClientRect().top>=window.innerHeight-12)observer.observe(el);
+      if(el.getBoundingClientRect().bottom>0)observer.observe(el);
     });
   }
+  if(motion.addEventListener)motion.addEventListener('change',event=>{
+    if(event.matches){scrollRevealObserver?.disconnect();activeReveals.forEach(a=>a.cancel());activeReveals.clear();}
+  });
+  document.addEventListener('focusin',event=>{
+    activeReveals.forEach(a=>{if(a.effect?.target?.contains(event.target))a.cancel();});
+  });
   let introActive=false;
   let scrollRevealObserver=null;
   function playOpeningIntro(){
@@ -73,7 +86,7 @@
     function onMotion(event){if(event.matches)finish(false);}
     document.addEventListener('keydown',onKey);
     if(motion.addEventListener)motion.addEventListener('change',onMotion);
-    failTimer=setTimeout(()=>finish(false),3900);
+    failTimer=setTimeout(()=>finish(false),4100);
     try{
       const width=field.clientWidth,height=field.clientHeight;
       if(!width||!height){finish(false);return;}
@@ -113,7 +126,7 @@
       exitTimer=setTimeout(()=>{
         overlay.classList.add('is-exiting');
         revealTimer=setTimeout(()=>finish(false),Math.min(1050,740+Math.ceil(n/cols)*45));
-      },2250);
+      },2450);
     }catch(_){finish(false);}
   }
   // Also handle a browser restoring the page from its back/forward cache.
