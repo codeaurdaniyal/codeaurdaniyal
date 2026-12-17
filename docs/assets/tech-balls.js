@@ -14,7 +14,7 @@
   // Reveal sections individually on entry; do not hide content awaiting JS or network.
   function setupScrollReveals(){
     if(motion.matches || !('IntersectionObserver' in window) || !Element.prototype.animate)return;
-    const targets=[...document.querySelectorAll('#work .section-head, #work .project, #about > div, #career .section-head, #career .career-card, #stack .section-head, #stack .stack-grid > article, #web .section-head, #web .web-list > article, #contact .contact')];
+    const targets=[...document.querySelectorAll('#work .section-head, #work .project, #about > div, #career .section-head, #career .career-card, #stack .section-head, #stack .stack-grid > article, #web .section-head, #web .web-project-grid > article, #contact .contact')];
     if(scrollRevealObserver)scrollRevealObserver.disconnect();
     const observer=new IntersectionObserver(items=>{
       for(const item of items){
