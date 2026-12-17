@@ -48,3 +48,6 @@ i[class^="ri-"],i[class*=" ri-"]{display:inline-flex;align-items:center;justify-
 .hero{padding-bottom:36px}
 }
 @media(max-width:380px){.nav nav{justify-content:flex-start;column-gap:18px}.nav nav a{font-size:12px}.actions .button{white-space:normal}}
+
+/* Header GitHub button: white label and icons, original dark surface. */
+.header .nav-cta,.header .nav-cta .button-label,.header .nav-cta i,.header .nav-cta:hover,.header .nav-cta:hover i{color:#ffffff}
