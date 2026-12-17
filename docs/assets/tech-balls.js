@@ -8,14 +8,16 @@
   const replayButton = document.getElementById('ball-replay');
   const status = document.getElementById('ball-status');
   if (!stage || !layer || !controls || !pauseButton || !replayButton || !status) return;
-  const technologies = [["Python","python","3776AB","Py"],["JavaScript","javascript","F7DF1E","JS"],["PHP","php","777BB4","PHP"],["Dart","dart","0175C2","Dart"],["TypeScript","typescript","3178C6","TS"],["C","c","00599C","C"],["C++","cplusplus","00599C","C++"],["HTML5","html5","E34F26","HTML"],["CSS3","css","1572B6","CSS"],["React","react","087EA4","React"],["Next.js","nextdotjs","343434","Next"],["Tailwind CSS","tailwindcss","0891B2","TW"],["Bootstrap","bootstrap","7952B3","BS"],["Flutter","flutter","02569B","FL"],["Flask","flask","576574","Flask"],["Laravel","laravel","FF2D20","LV"],["Node.js","nodedotjs","339933","Node"],["Express.js","express","454545","EX"],["MERN Stack",null,"157B73","MERN"],["WordPress","wordpress","21759B","WP"],["REST APIs","openapiinitiative","246B78","API"],["MongoDB","mongodb","3F8F29","MDB"],["PostgreSQL","postgresql","4169E1","PG"],["Firebase","firebase","FFAA00","FB"],["Supabase","supabase","3ECF8E","SB"],["Redis","redis","DC382D","Redis"],["Prisma","prisma","2D3748","PR"],["Solidity","solidity","363636","SOL"],["Ethereum","ethereum","627EEA","ETH"],["Hardhat","hardhat","EAB308","HH"],["Git","git","F05032","Git"],["GitHub","github","343434","GH"],["Pillow",null,"426B88","PIL"],["OpenPyXL",null,"217346","XLSX"],["Swagger","swagger","65A30D","SW"],["n8n","n8n","EA4B71","n8n"],["Linux","linux","EAB308","Linux"],["Cloudflare","cloudflare","F38020","CF"],["Docker","docker","2496ED","DK"],["Vercel","vercel","343434","V"],["Netlify","netlify","00A69C","NF"],["Render","render","4351E8","R"],["Technical SEO","googlesearchconsole","246B78","SEO"],["ChatGPT","openai","147D72","GPT"],["Codex",null,"343434","CDX"],["Gemini","googlegemini","4285F4","G"],["Claude","claude","C66B4D","CL"]];
+  const technologies = [["Python","python","3776AB","Py","#ffffff"],["JavaScript","javascript","F7DF1E","JS","#14202c"],["PHP","php","777BB4","PHP","#ffffff"],["Dart","dart","0175C2","Dart","#ffffff"],["TypeScript","typescript","3178C6","TS","#ffffff"],["C","c","00599C","C","#ffffff"],["C++","cplusplus","00599C","C++","#ffffff"],["HTML5","html5","E34F26","HTML","#ffffff"],["CSS3","css","1572B6","CSS","#ffffff"],["React","react","61DAFB","React","#14202c"],["Next.js","nextdotjs","151515","Next","#ffffff"],["Tailwind CSS","tailwindcss","06B6D4","TW","#14202c"],["Bootstrap","bootstrap","7952B3","BS","#ffffff"],["Flutter","flutter","02569B","FL","#ffffff"],["Flask","flask","576574","Flask","#ffffff"],["Laravel","laravel","FF2D20","LV","#ffffff"],["Node.js","nodedotjs","339933","Node","#ffffff"],["Express.js","express","454545","EX","#ffffff"],["MERN Stack",null,"157B73","MERN","#ffffff"],["WordPress","wordpress","21759B","WP","#ffffff"],["REST APIs","openapiinitiative","246B78","API","#ffffff"],["MongoDB","mongodb","47A248","MDB","#ffffff"],["PostgreSQL","postgresql","4169E1","PG","#ffffff"],["Firebase","firebase","FFCA28","FB","#14202c"],["Supabase","supabase","3ECF8E","SB","#14202c"],["Redis","redis","DC382D","Redis","#ffffff"],["Prisma","prisma","2D3748","PR","#ffffff"],["Solidity","solidity","363636","SOL","#ffffff"],["Ethereum","ethereum","627EEA","ETH","#ffffff"],["Hardhat","hardhat","F5C542","HH","#14202c"],["Git","git","F05032","Git","#ffffff"],["GitHub","github","24292F","GH","#ffffff"],["Pillow",null,"426B88","PIL","#ffffff"],["OpenPyXL",null,"217346","XLSX","#ffffff"],["Swagger","swagger","85EA2D","SW","#14202c"],["n8n","n8n","EA4B71","n8n","#ffffff"],["Linux","linux","FCC624","Linux","#14202c"],["Cloudflare","cloudflare","F38020","CF","#14202c"],["Docker","docker","2496ED","DK","#ffffff"],["Vercel","vercel","151515","V","#ffffff"],["Netlify","netlify","00C7B7","NF","#14202c"],["Render","render","46E3B7","R","#14202c"],["Technical SEO","googlesearchconsole","246B78","SEO","#ffffff"],["ChatGPT","openai","147D72","GPT","#ffffff"],["Codex",null,"343434","CDX","#ffffff"],["Gemini","googlegemini","4285F4","G","#ffffff"],["Claude","claude","D97757","CL","#ffffff"]];
   const cdn = 'https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/';
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const balls = technologies.map(([name, slug, color, initials]) => {
+  const balls = technologies.map(([name, slug, color, initials, ink]) => {
     const el = document.createElement('div');
     el.className = 'tech-ball';
     el.title = name;
     el.style.setProperty('--ball-color', '#' + color);
+    el.style.setProperty('--ball-ink', ink);
+    el.style.setProperty('--logo-filter', ink === '#ffffff' ? 'brightness(0) invert(1)' : 'brightness(0)');
     const fallback = document.createElement('span');
     fallback.className = 'ball-initial';
     fallback.textContent = initials;
@@ -36,11 +38,12 @@
   });
   let w = 0, h = 0, radius = 20, elapsed = 0, frame = 0, last = 0;
   let paused = false, staticMode = false, settled = false, dragging = null;
+  let inView = false, started = false;
   const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
   function measure() {
     w = stage.clientWidth;
     h = stage.clientHeight;
-    const size = clamp(Math.floor(Math.sqrt(w * (h - 40) / balls.length) * .75), 28, 54);
+    const size = clamp(Math.floor(Math.sqrt(w * (h - 20) / balls.length) * .86), 40, 96);
     radius = size / 2;
     layer.style.setProperty('--ball-size', size + 'px');
   }
@@ -62,7 +65,7 @@
     last = 0;
   }
   function schedule() {
-    if (!frame && !paused && !staticMode && !settled) frame = requestAnimationFrame(tick);
+    if (inView && !frame && !paused && !staticMode && !settled) frame = requestAnimationFrame(tick);
   }
   function reset(forceMotion = false) {
     stop();
@@ -146,7 +149,7 @@
   let calm=0;
   function tick(now) {
     frame=0;
-    if (paused || staticMode || settled) return;
+    if (!inView || paused || staticMode || settled) return;
     const dt = last ? Math.min((now-last)/1000,.032) : 1/60;
     last=now;
     step(dt/2); step(dt/2); draw();
@@ -168,7 +171,7 @@
     else{status.textContent=balls.length+' technologies · Drag to interact'; schedule();}
     updateControls();
   });
-  replayButton.addEventListener('click',()=>{calm=0;reset(true);});
+  replayButton.addEventListener('click',()=>{started=true;calm=0;reset(true);});
   layer.addEventListener('pointerdown',event=>{
     if(staticMode || paused || dragging || event.button!==0) return;
     const target=event.target.closest('.tech-ball');
@@ -206,10 +209,17 @@
       const nw=stage.clientWidth,nh=stage.clientHeight;
       if(nw===prevWidth&&nh===prevHeight)return;
       prevWidth=nw;prevHeight=nh;
-      calm=0;reset();
+      if(started){calm=0;reset();}
     });
     observer.observe(stage);
-  }else{window.addEventListener('resize',()=>{calm=0;reset();});}
-  if(motion.addEventListener)motion.addEventListener('change',()=>{calm=0;reset();});
-  reset();
+  }else{window.addEventListener('resize',()=>{if(started){calm=0;reset();}});}
+  if(motion.addEventListener)motion.addEventListener('change',()=>{if(started){calm=0;reset();}});
+  if(typeof IntersectionObserver !== 'undefined'){
+    const visibility = new IntersectionObserver(([entry])=>{
+      inView=entry.isIntersecting;
+      if(inView){if(!started){started=true;reset();}else schedule();}
+      else stop();
+    },{threshold:0.12});
+    visibility.observe(stage);
+  }else{inView=true;started=true;reset();}
 })();
