@@ -22,3 +22,5 @@ The unfinished Content Hub planning card is omitted from the website. The underl
 The previous screenshot assets are retained in the repository but are no longer loaded by the portfolio. No changes were made to the external websites or their framing headers.
 
 Homepage embeds use a fixed 1440 × 900 CSS-pixel desktop viewport scaled proportionally to the available card width. ResizeObserver refits previews on layout changes. Manual iframe scrolling and the nofollow external links remain available. No changes are made to embedded sites; user-agent-specific layouts may still differ.
+
+Read-only homepage previews now disable pointer interaction and iframe tab focus. Their outer containers scroll automatically using approximate full-page canvas heights estimated from the supplied screenshots, with manual scrolling and pause/play controls. Cross-origin document scrolling is not accessed. Viewport-height-dependent layouts and changed page lengths may produce cropping or extra blank space; exact internal scroll requires a cooperating script on each target site. External links remain nofollow.

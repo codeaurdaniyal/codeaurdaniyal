@@ -286,3 +286,12 @@ html.menu-open{overflow:hidden}
 .live-preview-viewport iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
 .live-preview-viewport.is-desktop-preview iframe{width:1440px;height:900px;max-width:none;max-height:none;transform-origin:top left;transform:scale(var(--desktop-preview-scale,1))}
 @media(max-width:680px){.live-preview-viewport{height:auto;aspect-ratio:8/5}.real-browser-controls>span{min-width:0;line-height:1.4}}
+
+/* Read-only long desktop canvases. The parent scrolls, not the cross-origin document. */
+.live-preview-viewport.is-desktop-preview{overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:#577181 #e6edf0;scroll-behavior:auto;touch-action:pan-y}
+.desktop-preview-track{position:relative;width:100%;height:100%;overflow:hidden}
+.live-preview-viewport iframe{pointer-events:none;user-select:none;-webkit-user-select:none}
+.live-preview-viewport.is-desktop-preview iframe{height:var(--desktop-preview-height,900px)}
+.live-preview-toggle{margin-left:auto;flex:none}
+.real-browser-controls{flex-wrap:wrap}
+@media(max-width:380px){.real-browser-controls>span{flex-basis:100%}.live-preview-toggle{margin-left:0}.live-preview-open{margin-left:auto}}
