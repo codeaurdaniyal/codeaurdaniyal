@@ -1,6 +1,6 @@
 # Portfolio website
 
-This folder contains a static HTML/CSS portfolio for Daniyal Saleem.
+This folder contains a static HTML/CSS/JavaScript portfolio for Daniyal Saleem.
 
 ## Local preview
 From repository root:
@@ -15,8 +15,9 @@ In the repository, open Settings > Pages > Build and deployment. Choose Deploy f
 ## Structure
 - index.html: all sections and content
 - assets/site.css: responsive layout, colors and typography
+- assets/tech-balls.js: interactive technology balls and accessible animation controls
 - assets/favicon.svg: local favicon
 - assets/mi-water-preview.png: existing portfolio illustration
 - .nojekyll: publish static files without Jekyll
 
-External project websites are displayed as non-clickable domains. GitHub source links are provided for engineering projects. The Content Hub project is labeled planning; illustrations are labeled, not live screenshots. Uses Remix Icon 4.9.0 from jsDelivr for decorative interface icons. No analytics, contact form, external scripts or backend required.
+External project websites are displayed as non-clickable domains. GitHub source links are provided for engineering projects. The Content Hub project is labeled planning; illustrations are labeled, not live screenshots. Uses Remix Icon 4.9.0 from jsDelivr for decorative interface icons. The hero uses a local vanilla JavaScript falling-logo simulation and Simple Icons v16 SVGs from jsDelivr, with text fallbacks when logos are unavailable. It supports pause, replay, pointer dragging and reduced-motion preferences. Contact uses a mailto link; no backend or contact form required.
