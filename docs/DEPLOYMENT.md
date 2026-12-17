@@ -20,3 +20,5 @@ Mobile and tablet widths up to 1000px use an icon-only GitHub button and accessi
 The unfinished Content Hub planning card is omitted from the website. The underlying repository is unchanged.
 
 The previous screenshot assets are retained in the repository but are no longer loaded by the portfolio. No changes were made to the external websites or their framing headers.
+
+Homepage embeds use a fixed 1440 × 900 CSS-pixel desktop viewport scaled proportionally to the available card width. ResizeObserver refits previews on layout changes. Manual iframe scrolling and the nofollow external links remain available. No changes are made to embedded sites; user-agent-specific layouts may still differ.

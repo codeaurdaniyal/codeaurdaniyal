@@ -280,3 +280,9 @@ html.menu-open{overflow:hidden}
 .live-preview-open:focus-visible,.live-preview-viewport iframe:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 @media(max-width:900px){.live-preview-viewport{height:400px}}
 @media(max-width:680px){.live-preview-viewport{height:clamp(350px,110vw,450px)}.live-preview-open{font-size:10px;padding:6px 8px}}
+
+/* Render embedded sites at a desktop breakpoint, then fit the whole browser viewport. */
+.live-preview-viewport{height:auto;aspect-ratio:8/5;min-height:0;position:relative;overflow:hidden}
+.live-preview-viewport iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.live-preview-viewport.is-desktop-preview iframe{width:1440px;height:900px;max-width:none;max-height:none;transform-origin:top left;transform:scale(var(--desktop-preview-scale,1))}
+@media(max-width:680px){.live-preview-viewport{height:auto;aspect-ratio:8/5}.real-browser-controls>span{min-width:0;line-height:1.4}}
