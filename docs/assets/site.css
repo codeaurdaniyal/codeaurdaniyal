@@ -114,3 +114,13 @@ html.intro-pending{overflow:hidden}
 @media(max-width:680px){.contact{grid-template-columns:minmax(0,1fr);gap:36px;padding:26px}.contact h2{font-size:clamp(36px,9vw,58px)}.contact-technologies{justify-self:start;max-width:340px;width:100%;border-top:1px solid #345463;padding-top:24px}.contact-tech-grid{gap:18px 10px}.contact-tech-ball{width:min(100%,72px)}.contact-email{font-size:14px}.contact-actions .button{white-space:normal;max-width:100%}.contact-tech-heading{text-align:left}}
 @media(max-width:360px){.contact{padding:19px}.contact h2{font-size:34px}.contact-tech-name{font-size:11px}.contact-tech-ball{width:min(100%,58px)}}
 @media(prefers-reduced-motion:reduce){.hero.hero-reveal .hero-copy,.hero.hero-reveal .hero-visual{animation:none!important}}
+
+/* Stable-size terminal with an accessible static source and a visual typing layer. */
+.typing-code{display:grid;min-width:0}
+.code-original,.code-live{grid-area:1/1;min-width:0}
+.typing-code.is-typing .code-original{visibility:hidden}
+.code-live[hidden]{display:none}
+.code-live{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+.code-live .typing-cursor{display:inline-block;width:.55em;height:1.05em;background:var(--accent);vertical-align:-.16em;margin-left:2px;animation:terminal-blink .9s steps(1,end) infinite}
+@keyframes terminal-blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.typing-code.is-typing .code-original{visibility:visible}.typing-code .code-live{display:none!important}.typing-cursor{animation:none}}
