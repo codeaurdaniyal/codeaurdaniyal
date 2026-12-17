@@ -257,7 +257,7 @@ html.menu-open{overflow:hidden}
 .real-browser-domain{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;overflow-wrap:anywhere;text-align:center}
 .real-browser-domain i{font-size:13px;color:#87bcb6;flex:none}
 .real-browser-indicator{display:grid;place-items:center;color:var(--muted);font-size:15px}
-.real-preview-viewport{height:clamp(280px,27vw,360px);overflow:auto;overscroll-behavior:contain;scroll-behavior:auto;scrollbar-width:thin;scrollbar-color:#577181 #e6edf0;background:#fff;outline-offset:-3px;touch-action:pan-y}
+.real-preview-viewport{height:clamp(280px,25.7vw,360px);overflow:auto;overscroll-behavior:contain;scroll-behavior:auto;scrollbar-width:thin;scrollbar-color:#577181 #e6edf0;background:#fff;outline-offset:-3px;touch-action:pan-y}
 .real-preview-viewport img{display:block;width:100%;height:auto;max-width:none;aspect-ratio:auto}
 .real-browser-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:43px;padding:5px 10px;background:#142332;color:#b8c9d7;border-top:1px solid #304454;font-size:11px}
 .real-browser-controls>span,.real-preview-toggle{display:flex;align-items:center;gap:6px}
@@ -267,8 +267,8 @@ html.menu-open{overflow:hidden}
 .real-preview-toggle[hidden]{display:none}
 .real-preview-toggle:hover{border-color:var(--accent)}
 .real-preview-toggle:focus-visible,.real-preview-viewport:focus-visible{outline:2px solid var(--accent)}
-@media(max-width:900px){.real-preview{padding:15px}.real-preview-viewport{height:300px}}
-@media(max-width:680px){.real-preview{padding:12px}.real-preview-viewport{height:clamp(250px,76vw,350px)}.real-browser-bar{font-size:10px;padding:0 8px}.real-browser-controls{font-size:10px}}
+@media(max-width:900px){.real-preview{padding:15px}}
+@media(max-width:680px){.real-preview{padding:12px}.real-browser-bar{font-size:10px;padding:0 8px}.real-browser-controls{font-size:10px}}
 @media(max-width:360px){.real-preview{padding:9px}.real-browser-bar{grid-template-columns:29px minmax(0,1fr) 18px;gap:4px}.real-browser-controls{padding-inline:7px}}
 
 
