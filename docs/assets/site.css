@@ -271,27 +271,8 @@ html.menu-open{overflow:hidden}
 @media(max-width:680px){.real-preview{padding:12px}.real-preview-viewport{height:clamp(250px,76vw,350px)}.real-browser-bar{font-size:10px;padding:0 8px}.real-browser-controls{font-size:10px}}
 @media(max-width:360px){.real-preview{padding:9px}.real-browser-bar{grid-template-columns:29px minmax(0,1fr) 18px;gap:4px}.real-browser-controls{padding-inline:7px}}
 
-/* Live homepage embeds replace screenshot scrolling. Native responsive layout, no raster scaling. */
-.live-preview-viewport{position:relative;width:100%;height:clamp(360px,34vw,460px);overflow:hidden;background:#fff;min-width:0}
-.live-preview-viewport iframe{display:block;width:100%;height:100%;border:0;background:#fff}
-.live-preview-open{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #3a5363;background:#182c3a;color:var(--text);border-radius:6px;padding:7px 10px;font:650 11px/1.3 system-ui;min-height:34px;white-space:nowrap}
-.live-preview-open i{color:var(--accent);font-size:15px}
-.live-preview-open:hover{border-color:var(--accent)}
-.live-preview-open:focus-visible,.live-preview-viewport iframe:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-@media(max-width:900px){.live-preview-viewport{height:400px}}
-@media(max-width:680px){.live-preview-viewport{height:clamp(350px,110vw,450px)}.live-preview-open{font-size:10px;padding:6px 8px}}
 
-/* Render embedded sites at a desktop breakpoint, then fit the whole browser viewport. */
-.live-preview-viewport{height:auto;aspect-ratio:8/5;min-height:0;position:relative;overflow:hidden}
-.live-preview-viewport iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
-.live-preview-viewport.is-desktop-preview iframe{width:1440px;height:900px;max-width:none;max-height:none;transform-origin:top left;transform:scale(var(--desktop-preview-scale,1))}
-@media(max-width:680px){.live-preview-viewport{height:auto;aspect-ratio:8/5}.real-browser-controls>span{min-width:0;line-height:1.4}}
-
-/* Read-only long desktop canvases. The parent scrolls, not the cross-origin document. */
-.live-preview-viewport.is-desktop-preview{overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:#577181 #e6edf0;scroll-behavior:auto;touch-action:pan-y}
-.desktop-preview-track{position:relative;width:100%;height:100%;overflow:hidden}
-.live-preview-viewport iframe{pointer-events:none;user-select:none;-webkit-user-select:none}
-.live-preview-viewport.is-desktop-preview iframe{height:var(--desktop-preview-height,900px)}
-.live-preview-toggle{margin-left:auto;flex:none}
-.real-browser-controls{flex-wrap:wrap}
-@media(max-width:380px){.real-browser-controls>span{flex-basis:100%}.live-preview-toggle{margin-left:0}.live-preview-open{margin-left:auto}}
+/* Native-resolution local previews, no iframe network or script overhead. */
+.real-preview-viewport img{pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;image-rendering:auto}
+.real-preview-viewport{overflow-y:auto;overflow-x:hidden}
+.real-browser-controls>span{min-width:0;line-height:1.4}

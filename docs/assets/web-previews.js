@@ -53,12 +53,12 @@
     s.viewport.addEventListener('wheel',()=>pause(s),{passive:true});
     s.viewport.addEventListener('pointerdown',()=>pause(s),{passive:true});
     s.viewport.addEventListener('focus',()=>pause(s));
-    s.image.addEventListener('load',()=>{s.position=s.viewport.scrollTop;sync();});
+    s.image.addEventListener('load',()=>{s.position=s.viewport.scrollTop;s.holdUntil=performance.now()+850;sync();});
     s.image.addEventListener('error',()=>{s.button.hidden=true;sync();});
   }
   if('IntersectionObserver' in window){
     const observer=new IntersectionObserver(entries=>{
-      for(const e of entries){const s=states.find(x=>x.viewport===e.target);if(s)s.visible=e.isIntersecting;}
+      for(const e of entries){const s=states.find(x=>x.viewport===e.target);if(s){if(e.isIntersecting&&!s.visible)s.holdUntil=performance.now()+850;s.visible=e.isIntersecting;}}
       sync();
     },{threshold:.08});
     states.forEach(s=>observer.observe(s.viewport));
