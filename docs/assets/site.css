@@ -283,3 +283,18 @@ html.menu-open{overflow:hidden}
 /* Hide the preview scrollbar while retaining native manual and automatic scrolling. */
 .real-preview-viewport{scrollbar-width:none;-ms-overflow-style:none}
 .real-preview-viewport::-webkit-scrollbar{display:none;width:0;height:0}
+
+/* Selected work: three equal cards on desktop, two on tablet, one on mobile. */
+#work .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+#work .project{min-width:0;display:flex;flex-direction:column}
+#work .project-media{height:clamp(200px,19vw,240px);min-height:0;padding:18px;flex:none}
+#work .water img{width:100%;height:100%;min-height:0;object-fit:contain;box-shadow:none}
+#work .project-copy{padding:22px;flex:1;min-width:0;gap:12px}
+#work .project h3{font-size:clamp(23px,2.2vw,28px);overflow-wrap:anywhere}
+#work .project-copy .text-link{margin-top:auto;padding-top:10px}
+#work .mini-window,#work .browser-sketch{min-width:0;max-width:100%}
+#work .mini-body{font-size:clamp(9px,1vw,12px)}
+#work .sketch-content{padding:12px;gap:9px}
+#work .sketch-text b{font-size:clamp(16px,1.7vw,22px)}
+@media(max-width:1024px){#work .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#work .project-media{height:230px}}
+@media(max-width:680px){#work .project-grid{grid-template-columns:minmax(0,1fr);gap:15px}#work .project-media{height:clamp(200px,55vw,260px);padding:16px}#work .project-copy{padding:20px}}
