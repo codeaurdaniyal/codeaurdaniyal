@@ -14,7 +14,7 @@
   // Reveal sections individually on entry; do not hide content awaiting JS or network.
   function setupScrollReveals(){
     if(motion.matches || !('IntersectionObserver' in window) || !Element.prototype.animate)return;
-    const targets=[...document.querySelectorAll('#work .section-head, #work .project, #about > div, #stack .section-head, #stack .stack-grid > article, #web .section-head, #web .web-list > article, #contact .contact')];
+    const targets=[...document.querySelectorAll('#work .section-head, #work .project, #about > div, #career .section-head, #career .career-card, #stack .section-head, #stack .stack-grid > article, #web .section-head, #web .web-list > article, #contact .contact')];
     const observer=new IntersectionObserver(items=>{
       for(const item of items){
         if(!item.isIntersecting)continue;
@@ -69,14 +69,27 @@
     if(motion.addEventListener)motion.addEventListener('change',onMotion);
     failTimer=setTimeout(()=>finish(false),3900);
     try{
-      const width=field.clientWidth,height=field.clientHeight,n=technologies.length;
+      const width=field.clientWidth,height=field.clientHeight;
       if(!width||!height){finish(false);return;}
-      const gap=width<600?5:9;
-      let size=Math.max(22,Math.min(width<600?52:96,Math.floor(Math.sqrt(width*Math.max(60,height*.46)/n)*.82)));
-      let cols=Math.max(1,Math.floor((width-20+gap)/(size+gap)));
-      // Fit all 47 circles into the lower half, including narrow and landscape screens.
-      while(size>18&&Math.ceil(n/cols)*(size+gap)>height*.50){size--;cols=Math.max(1,Math.floor((width-20+gap)/(size+gap)));}
-      const order=[...technologies];
+      const compact=width<=600||height<=460;
+      const gap=compact?6:9;
+      let size,cols,order;
+      if(compact){
+        // Give the most relevant technologies more room on phones instead of crowding 47 small circles.
+        const preferred=['Python','JavaScript','PHP','Dart','TypeScript','React','Next.js','Node.js','Laravel','Flask','Flutter','MongoDB','Firebase','PostgreSQL','Supabase','Redis','Tailwind CSS','WordPress','C','C++','HTML5','CSS3','Git','GitHub','Docker','Cloudflare','Express.js','MERN Stack','Bootstrap','Linux','Prisma','Swagger','REST APIs'];
+        cols=width<375?5:width<600?6:Math.max(7,Math.floor((width-20)/76));
+        size=Math.min(74,Math.max(36,Math.floor((width-20-(cols-1)*gap)/cols)));
+        const reserved=height<=460?Math.min(165,height*.48):Math.max(200,height*.40);
+        let rows=Math.max(1,Math.floor((height-reserved-12+gap)/(size+gap)));
+        const limit=Math.min(30,cols*rows);
+        order=preferred.slice(0,limit).map(name=>technologies.find(t=>t[0]===name)).filter(Boolean);
+      }else{
+        order=[...technologies];
+        size=Math.max(22,Math.min(96,Math.floor(Math.sqrt(width*Math.max(60,height*.46)/order.length)*.82)));
+        cols=Math.max(1,Math.floor((width-20+gap)/(size+gap)));
+        while(size>18&&Math.ceil(order.length/cols)*(size+gap)>height*.50){size--;cols=Math.max(1,Math.floor((width-20+gap)/(size+gap)));}
+      }
+      const n=order.length;
       for(let i=order.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[order[i],order[k]]=[order[k],order[i]];}
       const fragment=document.createDocumentFragment();
       order.forEach(([name,slug,color,initials,ink],i)=>{
