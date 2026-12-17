@@ -214,7 +214,7 @@ html.menu-open{overflow:hidden}
 .portfolio-intro.intro-viewport-locked{height:var(--intro-height);bottom:auto}
 
 /* Website project gallery with lightweight, locally rendered illustrative UI examples. */
-.web-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.web-project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px} @media(max-width:1024px){.web-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .web-project{display:flex;flex-direction:column;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden}
 .web-project-copy{padding:26px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex:1;min-width:0}
 .web-project-copy h3{font-size:clamp(24px,3vw,32px)}
@@ -276,3 +276,6 @@ html.menu-open{overflow:hidden}
 .real-preview-viewport img{pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;image-rendering:auto}
 .real-preview-viewport{overflow-y:auto;overflow-x:hidden}
 .real-browser-controls>span{min-width:0;line-height:1.4}
+
+/* Compact browser controls and consistent card spacing for the three-column gallery. */
+@media(min-width:1025px){.web-project-copy{padding:20px}.web-project-copy h3{font-size:clamp(22px,2vw,27px)}.real-preview{padding:14px}.real-browser-bar{font-size:10px;grid-template-columns:30px minmax(0,1fr) 18px;gap:5px;padding-inline:8px}.real-browser-controls{flex-wrap:wrap}.real-browser-controls>span{font-size:10px}.real-preview-toggle{margin-left:auto}}
