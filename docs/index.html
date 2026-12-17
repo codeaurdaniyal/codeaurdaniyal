@@ -9,22 +9,25 @@
 <meta property="og:title" content="Daniyal Saleem — Software Engineer">
 <meta property="og:description" content="Selected software projects, engineering workflows and technical expertise.">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="assets/favicon.png?v=3">
-<link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css?v=20261217-13">
 <script>
-/* Start each fresh navigation at the hero, without restoring previous scroll position. */
+/* Every navigation starts at the top. The early overlay is only a progressive enhancement. */
 (function () {
   try {
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+    window.scrollTo({top:0,left:0,behavior:'instant'});
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.documentElement.classList.add('intro-pending');
+    window.setTimeout(function () {
+      if (!document.documentElement.classList.contains('intro-running')) document.documentElement.classList.remove('intro-pending');
+    }, 5000);
   } catch (_) {}
-  window.scrollTo({top:0,left:0,behavior:'instant'});
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  document.documentElement.classList.add('intro-pending');
-  window.setTimeout(function () { document.documentElement.classList.remove('intro-pending'); }, 5000);
 })();
 </script>
+<link rel="icon" type="image/png" href="assets/favicon.png?v=3">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css?v=20261217-14">
+
 </head>
 <body>
 <div class="portfolio-intro" id="portfolio-intro" hidden role="dialog" aria-modal="true" aria-labelledby="intro-title" tabindex="-1">
@@ -37,9 +40,24 @@
   <div class="shell nav">
     <a class="brand" href="#home" aria-label="Daniyal Saleem, home"><span class="mark">D<span>.</span></span><span>codeaurdaniyal<small>ENGINEERING PORTFOLIO</small></span></a>
     <nav aria-label="Main navigation"><a href="#work"><i class="ri-folder-3-line" aria-hidden="true"></i><span>Work</span></a><a href="#about"><i class="ri-user-3-line" aria-hidden="true"></i><span>About</span></a><a href="#career"><i class="ri-briefcase-4-line" aria-hidden="true"></i><span>Career</span></a><a href="#stack"><i class="ri-stack-line" aria-hidden="true"></i><span>Stack</span></a><a href="#web"><i class="ri-global-line" aria-hidden="true"></i><span>Web portfolio</span></a></nav>
-    <a class="nav-cta" href="https://github.com/codeaurdaniyal"><i class="ri-github-fill leading-icon" aria-hidden="true"></i><span class="button-label">GitHub</span><i class="ri-arrow-right-up-line trailing-icon" aria-hidden="true"></i></a>
+    <div class="header-actions"><a class="nav-cta" href="https://github.com/codeaurdaniyal" aria-label="GitHub profile"><i class="ri-github-fill leading-icon" aria-hidden="true"></i><span class="button-label">GitHub</span><i class="ri-arrow-right-up-line trailing-icon" aria-hidden="true"></i></a><button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false" hidden><i class="ri-menu-3-line" aria-hidden="true"></i></button></div>
   </div>
 </header>
+<dialog class="mobile-menu" id="mobile-menu" aria-labelledby="mobile-menu-title" hidden>
+  <div class="mobile-menu-inner">
+    <div class="mobile-menu-head">
+      <div class="mobile-menu-identity"><span class="mark" aria-hidden="true">D<span>.</span></span><div><h2 id="mobile-menu-title">Daniyal Saleem</h2><p>Engineering portfolio</p></div></div>
+      <button type="button" class="mobile-menu-close" id="mobile-menu-close" aria-label="Close navigation menu"><i class="ri-close-line" aria-hidden="true"></i></button>
+    </div>
+    <p class="mobile-menu-caption">NAVIGATION</p>
+    <nav aria-label="Mobile navigation" class="mobile-menu-links">
+      <a href="#home"><i class="ri-home-4-line" aria-hidden="true"></i><span>Home</span></a>
+      <a href="#work"><i class="ri-folder-3-line" aria-hidden="true"></i><span>Work</span></a><a href="#about"><i class="ri-user-3-line" aria-hidden="true"></i><span>About</span></a><a href="#career"><i class="ri-briefcase-4-line" aria-hidden="true"></i><span>Career</span></a><a href="#stack"><i class="ri-stack-line" aria-hidden="true"></i><span>Stack</span></a><a href="#web"><i class="ri-global-line" aria-hidden="true"></i><span>Web portfolio</span></a>
+      <a href="#contact"><i class="ri-mail-line" aria-hidden="true"></i><span>Contact</span></a>
+    </nav>
+    <div class="mobile-menu-bottom"><a href="assets/Daniyal-Saleem-CV.pdf" download><i class="ri-file-download-line" aria-hidden="true"></i><span>Download CV</span></a></div>
+  </div>
+</dialog>
 <main id="main">
 <section class="hero shell" id="home">
   <div class="hero-copy">
@@ -137,7 +155,8 @@
 <div class="contact-tech-item" title="React"><span class="contact-tech-ball" style="--ball-color:#61DAFB;--ball-ink:#14202c;--logo-filter:brightness(0)"><span class="contact-logo-fallback" aria-hidden="true">React</span><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/react.svg" alt="" width="44" height="44" decoding="async" hidden></span><span class="contact-tech-name">React</span></div></div></aside></div></section>
 </main>
 <footer class="shell footer"><span>© 2026 Daniyal Saleem</span><span>Built with HTML, CSS &amp; JavaScript.</span><a href="#home">Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i></a></footer>
-<script src="assets/tech-balls.js?v=8" defer></script>
+<script src="assets/tech-balls.js?v=9" defer></script>
 <script src="assets/terminal-typing.js?v=1" defer></script>
+<script src="assets/mobile-menu.js?v=1" defer></script>
 </body>
 </html>

@@ -15,6 +15,7 @@
   function setupScrollReveals(){
     if(motion.matches || !('IntersectionObserver' in window) || !Element.prototype.animate)return;
     const targets=[...document.querySelectorAll('#work .section-head, #work .project, #about > div, #career .section-head, #career .career-card, #stack .section-head, #stack .stack-grid > article, #web .section-head, #web .web-list > article, #contact .contact')];
+    if(scrollRevealObserver)scrollRevealObserver.disconnect();
     const observer=new IntersectionObserver(items=>{
       for(const item of items){
         if(!item.isIntersecting)continue;
@@ -23,21 +24,29 @@
         item.target.animate([{opacity:0,transform:'translateY(24px)'},{opacity:1,transform:'translateY(0)'}],{duration:620,easing:'cubic-bezier(.2,.7,.2,1)',fill:'none'});
       }
     },{threshold:.08});
+    scrollRevealObserver=observer;
     targets.forEach(el=>{
       // Items already visible are left alone; later scroll entries animate.
       if(el.getBoundingClientRect().top>=window.innerHeight-12)observer.observe(el);
     });
   }
+  let introActive=false;
+  let scrollRevealObserver=null;
   function playOpeningIntro(){
     const overlay=document.getElementById('portfolio-intro');
     const field=document.getElementById('intro-balls');
     const root=document.documentElement;
-    if(!overlay||!field||!root.classList.contains('intro-pending')||motion.matches){
-      root.classList.remove('intro-pending');setupScrollReveals();return;
+    if(introActive)return;
+    if(!overlay||!field||motion.matches){
+      root.classList.remove('intro-pending','intro-running');setupScrollReveals();return;
     }
+    introActive=true;
+    root.classList.add('intro-pending','intro-running');
     let done=false,exitTimer=0,revealTimer=0,cleanupTimer=0,failTimer=0;
     const content=[...document.querySelectorAll('body > header, body > main, body > footer, body > .skip')];
     overlay.hidden=false;
+    overlay.style.setProperty('--intro-height', Math.round(window.innerHeight || root.clientHeight)+'px');
+    overlay.classList.add('intro-viewport-locked');
     overlay.removeAttribute('aria-hidden');
     overlay.classList.remove('is-exiting','is-leaving');
     field.replaceChildren();
@@ -47,25 +56,22 @@
     function finish(explicit=false){
       if(done)return;done=true;
       clearTimeout(exitTimer);clearTimeout(revealTimer);clearTimeout(cleanupTimer);clearTimeout(failTimer);
-      root.classList.remove('intro-pending');
+      root.classList.remove('intro-pending','intro-running');
       window.scrollTo({top:0,left:0,behavior:'instant'});
       content.forEach(el=>{el.inert=false;});
       document.removeEventListener('keydown',onKey);
-      window.removeEventListener('resize',onResize);
       if(motion.removeEventListener)motion.removeEventListener('change',onMotion);
       if(overlay.contains(document.activeElement))document.activeElement.blur();
       overlay.classList.add('is-leaving');
       overlay.setAttribute('aria-hidden','true');
       if(!motion.matches)document.getElementById('home')?.classList.add('hero-reveal');
       if(explicit){const main=document.getElementById('main');if(main){main.setAttribute('tabindex','-1');main.focus({preventScroll:true});}}
-      cleanupTimer=setTimeout(()=>{overlay.hidden=true;field.replaceChildren();},410);
+      cleanupTimer=setTimeout(()=>{overlay.hidden=true;field.replaceChildren();overlay.classList.remove('intro-viewport-locked');introActive=false;},410);
       setupScrollReveals();
     }
     function onKey(event){if(event.key==='Escape'){event.preventDefault();finish(true);}else if(event.key==='Tab'){event.preventDefault();overlay.focus({preventScroll:true});}}
-    function onResize(){finish(false);}
     function onMotion(event){if(event.matches)finish(false);}
     document.addEventListener('keydown',onKey);
-    window.addEventListener('resize',onResize);
     if(motion.addEventListener)motion.addEventListener('change',onMotion);
     failTimer=setTimeout(()=>finish(false),3900);
     try{
@@ -123,5 +129,6 @@
       window.scrollTo({top:0,left:0,behavior:'instant'});
     }
   });
+  window.scrollTo({top:0,left:0,behavior:'instant'});
   playOpeningIntro();
 })();
