@@ -11,6 +11,99 @@
   const technologies = [["Python","python","3776AB","Py","#ffffff"],["JavaScript","javascript","F7DF1E","JS","#14202c"],["PHP","php","777BB4","PHP","#ffffff"],["Dart","dart","0175C2","Dart","#ffffff"],["TypeScript","typescript","3178C6","TS","#ffffff"],["C","c","00599C","C","#ffffff"],["C++","cplusplus","00599C","C++","#ffffff"],["HTML5","html5","E34F26","HTML","#ffffff"],["CSS3","css","1572B6","CSS","#ffffff"],["React","react","61DAFB","React","#14202c"],["Next.js","nextdotjs","151515","Next","#ffffff"],["Tailwind CSS","tailwindcss","06B6D4","TW","#14202c"],["Bootstrap","bootstrap","7952B3","BS","#ffffff"],["Flutter","flutter","02569B","FL","#ffffff"],["Flask","flask","576574","Flask","#ffffff"],["Laravel","laravel","FF2D20","LV","#ffffff"],["Node.js","nodedotjs","339933","Node","#ffffff"],["Express.js","express","454545","EX","#ffffff"],["MERN Stack",null,"157B73","MERN","#ffffff"],["WordPress","wordpress","21759B","WP","#ffffff"],["REST APIs","openapiinitiative","246B78","API","#ffffff"],["MongoDB","mongodb","47A248","MDB","#ffffff"],["PostgreSQL","postgresql","4169E1","PG","#ffffff"],["Firebase","firebase","FFCA28","FB","#14202c"],["Supabase","supabase","3ECF8E","SB","#14202c"],["Redis","redis","DC382D","Redis","#ffffff"],["Prisma","prisma","2D3748","PR","#ffffff"],["Solidity","solidity","363636","SOL","#ffffff"],["Ethereum","ethereum","627EEA","ETH","#ffffff"],["Hardhat","hardhat","F5C542","HH","#14202c"],["Git","git","F05032","Git","#ffffff"],["GitHub","github","24292F","GH","#ffffff"],["Pillow",null,"426B88","PIL","#ffffff"],["OpenPyXL",null,"217346","XLSX","#ffffff"],["Swagger","swagger","85EA2D","SW","#14202c"],["n8n","n8n","EA4B71","n8n","#ffffff"],["Linux","linux","FCC624","Linux","#14202c"],["Cloudflare","cloudflare","F38020","CF","#14202c"],["Docker","docker","2496ED","DK","#ffffff"],["Vercel","vercel","151515","V","#ffffff"],["Netlify","netlify","00C7B7","NF","#14202c"],["Render","render","46E3B7","R","#14202c"],["Technical SEO","googlesearchconsole","246B78","SEO","#ffffff"],["ChatGPT","openai","147D72","GPT","#ffffff"],["Codex",null,"343434","CDX","#ffffff"],["Gemini","googlegemini","4285F4","G","#ffffff"],["Claude","claude","D97757","CL","#ffffff"]];
   const cdn = 'https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/';
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  // A short opening sequence, separate from the interactive footer simulation.
+  function playOpeningIntro() {
+    const overlay = document.getElementById('portfolio-intro');
+    const field = document.getElementById('intro-balls');
+    const skip = document.getElementById('intro-skip');
+    const root = document.documentElement;
+    if (!overlay || !field || !skip || !root.classList.contains('intro-pending')) return;
+    if (motion.matches) { root.classList.remove('intro-pending'); return; }
+    let finished = false, timer = 0, removalTimer = 0;
+    const previouslyFocused = document.activeElement;
+    const content = [...document.querySelectorAll('body > header, body > main, body > footer, body > .skip')];
+    overlay.hidden = false;
+    content.forEach(el => { el.inert = true; });
+    const finish = (explicit = false) => {
+      if (finished) return;
+      finished = true;
+      clearTimeout(timer);
+      clearTimeout(removalTimer);
+      try { sessionStorage.setItem('daniyal-intro-v1','1'); } catch (_) {}
+      root.classList.remove('intro-pending');
+      content.forEach(el => { el.inert = false; });
+      overlay.classList.add('is-leaving');
+      overlay.setAttribute('aria-hidden','true');
+      document.removeEventListener('keydown',onKey);
+      window.removeEventListener('resize',onResize);
+      if (motion.removeEventListener) motion.removeEventListener('change',onMotion);
+      if (explicit) {
+        const main = document.getElementById('main');
+        if (main) { main.setAttribute('tabindex','-1'); main.focus({preventScroll:true}); }
+      } else if (overlay.contains(document.activeElement)) {
+        if (previouslyFocused && previouslyFocused !== document.body) previouslyFocused.focus({preventScroll:true});
+        else document.activeElement.blur();
+      }
+      removalTimer = setTimeout(() => { overlay.hidden = true; field.replaceChildren(); }, 540);
+    };
+    const onKey = event => {
+      if (event.key === 'Escape') { event.preventDefault(); finish(true); }
+      if (event.key === 'Tab') { event.preventDefault(); skip.focus({preventScroll:true}); }
+    };
+    const onResize = () => finish(false);
+    const onMotion = event => { if (event.matches) finish(false); };
+    skip.addEventListener('click',()=>finish(true),{once:true});
+    document.addEventListener('keydown',onKey);
+    window.addEventListener('resize',onResize);
+    if(motion.addEventListener)motion.addEventListener('change',onMotion);
+    // Start the fail-safe before creating any visual elements.
+    timer=setTimeout(()=>finish(false),2700);
+    try {
+      const width=field.clientWidth, height=field.clientHeight;
+      if (!width || !height) { finish(false); return; }
+      const n=technologies.length;
+      const gap=width<600?5:9;
+      const size=Math.max(24,Math.min(width<600?52:96,Math.floor(Math.sqrt(width*Math.max(80,height*.50)/n)*.86)));
+      const columns=Math.max(1,Math.floor((width-20+gap)/(size+gap)));
+      const shuffled=[...technologies];
+      for(let i=shuffled.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[k]]=[shuffled[k],shuffled[i]];}
+      const fragment=document.createDocumentFragment();
+      shuffled.forEach(([name,slug,color,initials,ink],i)=>{
+        const row=Math.floor(i/columns), col=i%columns;
+        const inRow=Math.min(columns,n-row*columns);
+        const rowWidth=inRow*size+(inRow-1)*gap;
+        const x=(width-rowWidth)/2+col*(size+gap);
+        const y=height-size-8-row*(size+gap);
+        const el=document.createElement('div');
+        el.className='intro-ball';
+        el.style.setProperty('--size',size+'px');
+        el.style.setProperty('--x',x+'px');
+        el.style.setProperty('--y',Math.max(0,y)+'px');
+        el.style.setProperty('--delay',(i*.014+Math.random()*.12).toFixed(3)+'s');
+        el.style.setProperty('--duration',(.92+Math.random()*.35).toFixed(3)+'s');
+        el.style.setProperty('--bounce',Math.round(size*.23)+'px');
+        el.style.setProperty('--ball-color','#'+color);
+        el.style.setProperty('--ball-ink',ink);
+        el.style.setProperty('--logo-filter',ink==='#ffffff'?'brightness(0) invert(1)':'brightness(0)');
+        const fallback=document.createElement('span');
+        fallback.className='intro-initial';
+        fallback.textContent=initials;
+        el.append(fallback);
+        if(slug){
+          const img=new Image();
+          img.alt='';img.hidden=true;img.decoding='async';
+          img.addEventListener('load',()=>{img.hidden=false;fallback.hidden=true;},{once:true});
+          img.addEventListener('error',()=>img.remove(),{once:true});
+          el.append(img);img.src=cdn+slug+'.svg';
+        }
+        fragment.append(el);
+      });
+      field.append(fragment);
+    } catch (_) { finish(false); }
+  }
+  playOpeningIntro();
+
   const balls = technologies.map(([name, slug, color, initials, ink]) => {
     const el = document.createElement('div');
     el.className = 'tech-ball';

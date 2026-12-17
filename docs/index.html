@@ -11,9 +11,24 @@
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css?v=20261217-7">
+<link rel="stylesheet" href="assets/site.css?v=20261217-8">
+<script>
+/* The intro is optional. The page always remains available without JavaScript. */
+(function () {
+  try {
+    if (location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches || sessionStorage.getItem('daniyal-intro-v1')) return;
+  } catch (_) { return; }
+  document.documentElement.classList.add('intro-pending');
+  window.setTimeout(function () { document.documentElement.classList.remove('intro-pending'); }, 4200);
+})();
+</script>
 </head>
 <body>
+<div class="portfolio-intro" id="portfolio-intro" hidden role="dialog" aria-modal="true" aria-labelledby="intro-title">
+  <div class="intro-balls" id="intro-balls" aria-hidden="true"></div>
+  <div class="intro-top"><span class="intro-wordmark"><span class="mark">D<span>.</span></span> codeaurdaniyal</span><button class="intro-skip" id="intro-skip" type="button">Skip intro <i class="ri-arrow-right-line" aria-hidden="true"></i></button></div>
+  <div class="intro-copy"><p class="eyebrow">SOFTWARE ENGINEER / DEVELOPER PORTFOLIO</p><h2 id="intro-title">Daniyal Saleem<span>.</span></h2><p>Build. Test. Improve.</p></div>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="shell nav">
@@ -95,6 +110,6 @@
 </section>
 </main>
 <footer class="shell footer"><span>© 2026 Daniyal Saleem</span><span>Built with HTML &amp; CSS.</span><a href="#home">Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i></a></footer>
-<script src="assets/tech-balls.js?v=2" defer></script>
+<script src="assets/tech-balls.js?v=3" defer></script>
 </body>
 </html>
