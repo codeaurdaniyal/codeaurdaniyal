@@ -122,6 +122,7 @@ My development toolkit and technologies I work with or explore across software e
 | `mi-water.com` | Drinking-water business website |
 | `wordslibrary.com` | Word resource website |
 | `peinados.mx` | Spanish-language hairstyle inspiration website |
+| [`trendinghairstyle.com`](https://trendinghairstyle.com/) | Custom WordPress theme for browsing hairstyles by length, texture and occasion |
 | `stylish-names.net` | Stylish text and name generation website |
 
 Commercial projects may have private source code. Live sites and portfolio previews demonstrate project scope; public repositories provide inspectable source where available.
