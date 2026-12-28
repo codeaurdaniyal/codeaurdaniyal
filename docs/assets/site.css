@@ -105,8 +105,8 @@ html.intro-pending{overflow:hidden}
 .contact-tech-heading{font:650 10px/1.6 ui-monospace,monospace;letter-spacing:.13em;color:var(--muted);margin:0 0 18px}
 .contact-tech-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px;align-items:start;justify-items:center}
 .contact-tech-item{display:flex;align-items:center;flex-direction:column;gap:8px;min-width:0;width:100%}
-.contact-tech-ball{width:min(100%,76px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--ball-color);color:var(--ball-ink);border:1px solid #ffffff25;box-shadow:inset 0 2px 3px #ffffff22,inset 0 -4px 8px #0003,0 5px 12px #0003;flex:none}
-.contact-tech-ball .tech-mark{width:56%;height:56%;fill:currentColor}
+.contact-tech-ball{position:relative;width:min(100%,76px);aspect-ratio:1;border-radius:50%;background:var(--ball-color);color:var(--ball-ink);border:1px solid #ffffff25;box-shadow:inset 0 2px 3px #ffffff22,inset 0 -4px 8px #0003,0 5px 12px #0003;flex:none}
+.contact-tech-ball .tech-mark{position:absolute;top:22%;left:22%;width:56%;height:56%;fill:currentColor}
 
 
 .contact-tech-name{font-size:12px;color:#d6e3ed;line-height:1.25;overflow-wrap:anywhere;text-align:center}
