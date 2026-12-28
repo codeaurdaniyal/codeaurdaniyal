@@ -76,9 +76,9 @@ html.intro-pending{overflow:hidden}
 .intro-copy h2>span{color:var(--accent)}
 .intro-copy>p:last-child{color:var(--muted);font-size:clamp(15px,2vw,21px);margin-top:16px}
 .intro-ball{position:absolute;top:0;left:var(--x);width:var(--size);height:var(--size);display:grid;place-items:center;border-radius:50%;background:var(--ball-color);color:var(--ball-ink);border:1px solid #ffffff24;box-shadow:inset 0 3px 6px #ffffff25,inset 0 -5px 10px #0003,0 5px 12px #0005;transform:translate3d(0,calc(-1 * var(--size) - 20px),0);animation:intro-drop var(--duration) cubic-bezier(.46,0,.74,.42) var(--delay) both}
-.intro-ball img{width:56%;height:56%;object-fit:contain;filter:var(--logo-filter)}
-.intro-ball .intro-initial{font:750 clamp(10px,1.4vw,19px)/1 system-ui;text-align:center;max-width:85%;overflow-wrap:anywhere}
-.intro-ball img[hidden],.intro-ball .intro-initial[hidden]{display:none}
+.intro-ball .tech-mark{width:56%;height:56%;fill:currentColor}
+
+
 @keyframes intro-drop{0%{transform:translate3d(0,calc(-1 * var(--size) - 24px),0) rotate(-16deg)}68%{transform:translate3d(0,var(--y),0) rotate(7deg)}82%{transform:translate3d(0,calc(var(--y) - var(--bounce)),0) rotate(-4deg);animation-timing-function:ease-in}94%{transform:translate3d(0,var(--y),0) rotate(1deg)}100%{transform:translate3d(0,var(--y),0) rotate(0deg)}}
 @media(max-width:600px){.intro-copy{top:105px}.intro-wordmark{font-size:12px}.intro-wordmark .mark{width:34px;height:34px}.intro-copy>p:last-child{margin-top:12px}}
 @media(max-height:460px){.intro-copy{top:85px}.intro-copy h2{font-size:clamp(30px,7vw,65px)}}
@@ -106,9 +106,9 @@ html.intro-pending{overflow:hidden}
 .contact-tech-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px;align-items:start;justify-items:center}
 .contact-tech-item{display:flex;align-items:center;flex-direction:column;gap:8px;min-width:0;width:100%}
 .contact-tech-ball{width:min(100%,76px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--ball-color);color:var(--ball-ink);border:1px solid #ffffff25;box-shadow:inset 0 2px 3px #ffffff22,inset 0 -4px 8px #0003,0 5px 12px #0003;flex:none}
-.contact-tech-ball img{width:56%;height:56%;object-fit:contain;filter:var(--logo-filter)}
-.contact-tech-ball img[hidden],.contact-logo-fallback[hidden]{display:none}
-.contact-logo-fallback{font:750 clamp(11px,1.6vw,18px)/1 system-ui;color:inherit}
+.contact-tech-ball .tech-mark{width:56%;height:56%;fill:currentColor}
+
+
 .contact-tech-name{font-size:12px;color:#d6e3ed;line-height:1.25;overflow-wrap:anywhere;text-align:center}
 @media(max-width:900px){.contact{gap:28px;padding:clamp(26px,4vw,48px)}.contact h2{font-size:clamp(36px,5.6vw,59px)}.contact-tech-ball{width:min(100%,65px)}}
 @media(max-width:680px){.contact{grid-template-columns:minmax(0,1fr);gap:36px;padding:26px}.contact h2{font-size:clamp(36px,9vw,58px)}.contact-technologies{justify-self:start;max-width:340px;width:100%;border-top:1px solid #345463;padding-top:24px}.contact-tech-grid{gap:18px 10px}.contact-tech-ball{width:min(100%,72px)}.contact-email{font-size:14px}.contact-actions .button{white-space:normal;max-width:100%}.contact-tech-heading{text-align:left}}
@@ -160,7 +160,7 @@ html.intro-pending{overflow:hidden}
 @media(max-width:680px){.profile-about,.career-grid{grid-template-columns:minmax(0,1fr)}.about-person{gap:14px;margin-top:23px}.about-person img{width:112px;border-radius:13px}.about-person h3{font-size:22px}.about-person p{font-size:13px}.about-points li{font-size:13px}.career-grid{gap:12px}.career-card{padding:19px}.nav nav{justify-content:flex-start;column-gap:15px}.actions .button{max-width:100%}}
 @media(max-width:360px){.about-person{gap:11px}.about-person img{width:92px}.about-person h3{font-size:20px}.profile-actions .button{white-space:normal}.career-date{white-space:normal}}
 /* Larger opening logos on phones, with a deliberately uncluttered responsive layout. */
-@media(max-width:600px){.intro-copy{top:clamp(78px,16vh,115px)}.intro-copy h2{font-size:clamp(35px,8.5vw,54px)}.intro-ball img{width:62%;height:62%}.intro-ball .intro-initial{font-size:clamp(12px,3.6vw,18px)}}
+@media(max-width:600px){.intro-copy{top:clamp(78px,16vh,115px)}.intro-copy h2{font-size:clamp(35px,8.5vw,54px)}.intro-ball .tech-mark{width:62%;height:62%}}
 @media(max-height:460px){.intro-copy{top:62px}.intro-copy h2{font-size:clamp(28px,6vw,48px)}.intro-copy>p:last-child{margin-top:6px}}
 
 /* Compact responsive header and a native modal left-side navigation drawer. */

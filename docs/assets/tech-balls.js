@@ -1,16 +1,56 @@
 /* Portfolio opening and scroll reveals. All page content remains accessible without JS. */
 (() => {
   'use strict';
-  const technologies = [["Python","python","3776AB","Py","#ffffff"],["JavaScript","javascript","F5A623","JS","#ffffff"],["PHP","php","777BB4","PHP","#ffffff"],["Dart","dart","0175C2","Dart","#ffffff"],["TypeScript","typescript","3178C6","TS","#ffffff"],["C","c","00599C","C","#ffffff"],["C++","cplusplus","00599C","C++","#ffffff"],["HTML5","html5","E34F26","HTML","#ffffff"],["CSS3","css","1572B6","CSS","#ffffff"],["React","react","61DAFB","React","#14202c"],["Next.js","nextdotjs","151515","Next","#ffffff"],["Tailwind CSS","tailwindcss","06B6D4","TW","#14202c"],["Bootstrap","bootstrap","7952B3","BS","#ffffff"],["Flutter","flutter","02569B","FL","#ffffff"],["Flask","flask","576574","Flask","#ffffff"],["Laravel","laravel","FF2D20","LV","#ffffff"],["Node.js","nodedotjs","339933","Node","#ffffff"],["Express.js","express","454545","EX","#ffffff"],["MERN Stack",null,"157B73","MERN","#ffffff"],["WordPress","wordpress","21759B","WP","#ffffff"],["REST APIs","openapiinitiative","246B78","API","#ffffff"],["MongoDB","mongodb","47A248","MDB","#ffffff"],["PostgreSQL","postgresql","4169E1","PG","#ffffff"],["Firebase","firebase","FFCA28","FB","#14202c"],["Supabase","supabase","3ECF8E","SB","#14202c"],["Redis","redis","DC382D","Redis","#ffffff"],["Prisma","prisma","2D3748","PR","#ffffff"],["Solidity","solidity","363636","SOL","#ffffff"],["Ethereum","ethereum","627EEA","ETH","#ffffff"],["Hardhat","hardhat","F5C542","HH","#14202c"],["Git","git","F05032","Git","#ffffff"],["GitHub","github","24292F","GH","#ffffff"],["Pillow",null,"426B88","PIL","#ffffff"],["OpenPyXL",null,"217346","XLSX","#ffffff"],["Swagger","swagger","85EA2D","SW","#14202c"],["n8n","n8n","EA4B71","n8n","#ffffff"],["Linux","linux","FCC624","Linux","#14202c"],["Cloudflare","cloudflare","F38020","CF","#14202c"],["Docker","docker","2496ED","DK","#ffffff"],["Vercel","vercel","151515","V","#ffffff"],["Netlify","netlify","00C7B7","NF","#14202c"],["Render","render","46E3B7","R","#14202c"],["Technical SEO","googlesearchconsole","246B78","SEO","#ffffff"],["ChatGPT","openai","147D72","GPT","#ffffff"],["Codex",null,"343434","CDX","#ffffff"],["Gemini","googlegemini","4285F4","G","#ffffff"],["Claude","claude","D97757","CL","#ffffff"]];
-  const cdn = 'https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/';
+  const technologies = [
+    ["Python","python","3776AB","#ffffff"],
+    ["JavaScript","javascript","F5A623","#ffffff"],
+    ["PHP","php","777BB4","#ffffff"],
+    ["Dart","dart","0175C2","#ffffff"],
+    ["TypeScript","typescript","3178C6","#ffffff"],
+    ["C","c","00599C","#ffffff"],
+    ["C++","cplusplus","00599C","#ffffff"],
+    ["HTML5","html5","E34F26","#ffffff"],
+    ["CSS3","css","1572B6","#ffffff"],
+    ["React","react","61DAFB","#14202c"],
+    ["Next.js","nextdotjs","151515","#ffffff"],
+    ["Tailwind CSS","tailwindcss","06B6D4","#14202c"],
+    ["Bootstrap","bootstrap","7952B3","#ffffff"],
+    ["Flutter","flutter","02569B","#ffffff"],
+    ["Flask","flask","576574","#ffffff"],
+    ["Laravel","laravel","FF2D20","#ffffff"],
+    ["Node.js","nodedotjs","339933","#ffffff"],
+    ["Express.js","express","454545","#ffffff"],
+    ["MERN Stack","mern","157B73","#ffffff"],
+    ["WordPress","wordpress","21759B","#ffffff"],
+    ["REST APIs","openapiinitiative","246B78","#ffffff"],
+    ["MongoDB","mongodb","47A248","#ffffff"],
+    ["PostgreSQL","postgresql","4169E1","#ffffff"],
+    ["Firebase","firebase","FFCA28","#14202c"],
+    ["Supabase","supabase","3ECF8E","#14202c"],
+    ["Redis","redis","DC382D","#ffffff"],
+    ["Prisma","prisma","2D3748","#ffffff"],
+    ["Solidity","solidity","363636","#ffffff"],
+    ["Ethereum","ethereum","627EEA","#ffffff"],
+    ["Hardhat","hardhat","F5C542","#14202c"],
+    ["Git","git","F05032","#ffffff"],
+    ["GitHub","github","24292F","#ffffff"],
+    ["Pillow","pillow","426B88","#ffffff"],
+    ["OpenPyXL","openpyxl","217346","#ffffff"],
+    ["Swagger","swagger","85EA2D","#14202c"],
+    ["n8n","n8n","EA4B71","#ffffff"],
+    ["Linux","linux","FCC624","#14202c"],
+    ["Cloudflare","cloudflare","F38020","#14202c"],
+    ["Docker","docker","2496ED","#ffffff"],
+    ["Vercel","vercel","151515","#ffffff"],
+    ["Netlify","netlify","00C7B7","#14202c"],
+    ["Render","render","46E3B7","#14202c"],
+    ["Technical SEO","googlesearchconsole","246B78","#ffffff"],
+    ["ChatGPT","openai","147D72","#ffffff"],
+    ["Codex","codex","343434","#ffffff"],
+    ["Gemini","googlegemini","4285F4","#ffffff"],
+    ["Claude","claude","D97757","#ffffff"]
+  ];
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  // Static contact icons keep readable initials if the CDN fails.
-  document.querySelectorAll('.contact-tech-ball img').forEach(img => {
-    const fallback=img.parentElement.querySelector('.contact-logo-fallback');
-    const show=()=>{if(img.naturalWidth){img.hidden=false;fallback.hidden=true;}};
-    img.addEventListener('load',show,{once:true});
-    if(img.complete)show();
-  });
   // Reveal each section's content on entry, without hiding the static page before JavaScript.
   const activeReveals=new Set();
   function setupScrollReveals(){
@@ -111,15 +151,20 @@
       const n=order.length;
       for(let i=order.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[order[i],order[k]]=[order[k],order[i]];}
       const fragment=document.createDocumentFragment();
-      order.forEach(([name,slug,color,initials,ink],i)=>{
+      order.forEach(([name,slug,color,ink],i)=>{
         const row=Math.floor(i/cols),col=i%cols,count=Math.min(cols,n-row*cols);
         const x=(width-(count*size+(count-1)*gap))/2+col*(size+gap);
         const y=Math.max(0,height-size-8-row*(size+gap));
         const el=document.createElement('div');el.className='intro-ball';
-        const props={'--size':size+'px','--x':x+'px','--y':y+'px','--delay':(i*.014+Math.random()*.12).toFixed(3)+'s','--duration':(.92+Math.random()*.35).toFixed(3)+'s','--bounce':Math.round(size*.23)+'px','--exit-delay':(row*.045+Math.random()*.07).toFixed(3)+'s','--exit-distance':(height-y+size+30)+'px','--drift':Math.round((Math.random()-.5)*size)+'px','--ball-color':'#'+color,'--ball-ink':ink,'--logo-filter':ink==='#ffffff'?'brightness(0) invert(1)':'brightness(0)'};
+        const props={'--size':size+'px','--x':x+'px','--y':y+'px','--delay':(i*.014+Math.random()*.12).toFixed(3)+'s','--duration':(.92+Math.random()*.35).toFixed(3)+'s','--bounce':Math.round(size*.23)+'px','--exit-delay':(row*.045+Math.random()*.07).toFixed(3)+'s','--exit-distance':(height-y+size+30)+'px','--drift':Math.round((Math.random()-.5)*size)+'px','--ball-color':'#'+color,'--ball-ink':ink};
         Object.entries(props).forEach(([key,value])=>el.style.setProperty(key,value));
-        const fallback=document.createElement('span');fallback.className='intro-initial';fallback.textContent=initials;el.append(fallback);
-        if(slug){const img=new Image();img.alt='';img.hidden=true;img.decoding='async';img.addEventListener('load',()=>{img.hidden=false;fallback.hidden=true;},{once:true});img.addEventListener('error',()=>img.remove(),{once:true});el.append(img);img.src=cdn+slug+'.svg';}
+        const logo = document.createElementNS('http://www.w3.org/2000/svg','svg');
+        const use = document.createElementNS(logo.namespaceURI,'use');
+        logo.setAttribute('class','tech-mark');
+        logo.setAttribute('aria-hidden','true');
+        use.setAttribute('href','#tech-'+slug);
+        logo.append(use);
+        el.append(logo);
         fragment.append(el);
       });
       field.append(fragment);
